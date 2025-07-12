@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <AlienRace.AlienBackstoryDef Name="GiantBackStory" Abstract="True">
+    <bodyTypeMale>GiantM</bodyTypeMale>
+    <bodyTypeFemale>GiantF</bodyTypeFemale>
+  </AlienRace.AlienBackstoryDef>
+
+  <!-- 유년기 -->
+    <AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+        <defName>Giant_CheesemakerChild</defName>
+		<title>Giant Cheesemaker Child</title>
+		<titleShort>cheesemaker child</titleShort>
+		<description>[PAWN_nameDef] is a child of a cheese craftsman who grew up caring for mammoths.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Mining>-1</Mining>
+			<Plants>-1</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<workDisables>
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_SlothhunterChild</defName>
+		<title>Giant Slothhunter Child</title>
+		<titleShort>slothhunter child</titleShort>
+		<description>[PAWN_nameDef] A grew up following his parents and learning how to hunt powerful mega sloths.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>2</Shooting>
+			<Melee>1</Melee>
+			<Social>-2</Social>
+			<Animals>1</Animals>
+			<Crafting>-4</Crafting>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>NightOwl</defName>
+				<chance>65</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>PlantWork</li>
+			<li>Mining</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_SlaveGiant</defName>
+		<title>Giant Slave Giant</title>
+		<titleShort>slave giant</titleShort>
+		<description>[PAWN_nameDef] is unfortunate fate began with the capture of small people.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>-2</Shooting>
+			<Melee>-2</Melee>
+			<Mining>2</Mining>
+			<Plants>3</Plants>
+			<Construction>2</Construction>
+			<Crafting>-2</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Wimp</defName>
+				<chance>90</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_NomadicGiantsChild</defName>
+		<title>Giant Nomadic Giants Child</title>
+		<titleShort>nomadic giants child</titleShort>
+		<description>[PAWN_nameDef] was born in a small nomadic tribe and learned how to hunt raw things.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Melee>1</Melee>
+			<Mining>-2</Mining>
+			<Construction>2</Construction>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">Nerves</defName>
+				<chance>75</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>PlantWork</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_SquireGiant</defName>
+		<title>Giant Squire Giant</title>
+		<titleShort>squire giant</titleShort>
+		<description>[PAWN_nameDef] learned to fight as a young squire of giant warriors.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>3</Melee>
+			<Mining>-2</Mining>
+			<Plants>-2</Plants>
+			<Crafting>-3</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Nimble</defName>
+				<chance>75</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>Intellectual</li>
+			<li>Animals</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_PlainsGiantsChild</defName>
+		<title>Giant Plains Giants Child</title>
+		<titleShort>plains giants child giant</titleShort>
+		<description>[PAWN_nameDef] has lived on the plains of the Great Plains.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>1</Melee>
+			<Plants>4</Plants>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Kind</defName>
+				<chance>60</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Crafting</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_YoungGiantSoldier</defName>
+		<title>Giant Young Giant Soldier</title>
+		<titleShort>young giant soldier</titleShort>
+		<description>[PAWN_nameDef] has been following the war since childhood.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Shooting>2</Shooting>
+			<Melee>2</Melee>
+			<Social>-2</Social>
+			<Crafting>-4</Crafting>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Brawler</defName>
+				<chance>75</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>Mining</li>
+			<li>PlantWork</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Animals</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>Giant_GiantismGiant</defName>
+		<title>Giant Giantism Giant</title>
+		<titleShort>giantism giant</titleShort>
+		<description>[PAWN_nameDef] has a very large body among giants.</description>
+		<slot>Childhood</slot>
+		<skillGains>
+			<Melee>2</Melee>
+			<Mining>4</Mining>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Giantism</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Crafting</li>
+			<li>Social</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+    <!-- 성년기 -->
+
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>WeedChewer</defName>
+		<title>Weed Chewer</title>
+		<titleShort>weed chewer</titleShort>
+		<description>[PAWN_nameDef] is crazy about chewing weeds and leaves.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>-3</Social>
+			<Plants>2</Plants>
+		</skillGains>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Crafting</li>
+			<li>Animals</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>WoodSwallower</defName>
+		<title>Wood Swallower</title>
+		<titleShort>wood swallower</titleShort>
+		<description>[PAWN_nameDef] is such a big eater that he can swallow the whole tree!</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>1</Melee>
+			<Social>-2</Social>
+			<Plants>5</Plants>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">Neurotic</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Crafting</li>
+			<li>Animals</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>SendChewer</defName>
+		<title>Send Chewer</title>
+		<titleShort>send chewer</titleShort>
+		<description>[PAWN_nameDef]  enjoys the sound of chewing on grains of sand.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Social>-3</Social>
+			<Mining>2</Mining>
+		</skillGains>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Crafting</li>
+			<li>Animals</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>RockSwallower</defName>
+		<title>Rock Swallower</title>
+		<titleShort>rock swallower</titleShort>
+		<description>[PAWN_nameDef] believes in his stomach and swallows it to the rock!</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>1</Melee>
+			<Social>-2</Social>
+			<Mining>5</Mining>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">Neurotic</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Crafting</li>
+			<li>Animals</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>StoneStacker</defName>
+		<title>Stone Stacker</title>
+		<titleShort>stone stacker</titleShort>
+		<description>[PAWN_nameDef] has a talent for building stones especially among giants.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>4</Construction>
+			<Crafting>-2</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="2">Industriousness</defName>
+				<chance>80</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>RhinoButcher</defName>
+		<title>Rhino Butcher</title>
+		<titleShort>rhino butcher</titleShort>
+		<description>[PAWN_nameDef] slaughtering the rhino's thick leather is evidence of long-term research.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>2</Melee>
+			<Animals>2</Animals>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Bloodlust</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Crafting</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantWarrior</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>CheeseMaster</defName>
+		<title>Cheese Master</title>
+		<titleShort>cheese master</titleShort>
+		<description>[PAWN_nameDef] is a great cook who makes great fermented foods out of animal milk!</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Cooking>4</Cooking>
+	    </skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">NaturalMood</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Crafting</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>PillarThrower</defName>
+		<title>Pillar Thrower</title>
+		<titleShort>pillar thrower</titleShort>
+		<description>[PAWN_nameDef] is a master of throwing columns, a game of giants.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>5</Shooting>
+			<Construction>-3</Construction>
+			<Melee>2</Melee>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="-1">ShootingAccuracy</defName>
+				<chance>85</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Crafting</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>SlothHunter</defName>
+		<title>Sloth Hunter</title>
+		<titleShort>sloth hunter</titleShort>
+		<description>[PAWN_nameDef] is an outstanding hunter who has observed the mega sloth perfectly.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>3</Shooting>
+			<Melee>2</Melee>
+			<Animals>3</Animals>
+			<Plants>-3</Plants>
+			<Crafting>-3</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">ShootingAccuracy</defName>
+				<chance>85</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Social</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>ManHunter</defName>
+		<title>Man Hunter</title>
+		<titleShort>man hunter</titleShort>
+		<description>[PAWN_nameDef] is a gourmet who is aiming for a relatively small and weak species.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>-2</Melee>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Cannibal</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Crafting</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>ThrumboHunter</defName>
+		<title>Thrumbo Hunter</title>
+		<titleShort>thrumbo hunters</titleShort>
+		<description>[PAWN_nameDef] is one of those who hunts Thrumbo, which is feared by giants.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>4</Melee>
+			<Animals>2</Animals>
+			<Mining>-2</Mining>
+			<Plants>-2</Plants>
+			<Crafting>-3</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="2">SpeedOffset</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>BugHunter</defName>
+		<title>Bug Hunter</title>
+		<titleShort>bug hunter</titleShort>
+		<description>[PAWN_nameDef] hunted for a long time large bugs that popped out of the cave, and his body adapted to the insect venom.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>2</Construction>
+			<Melee>3</Melee>
+			<Mining>3</Mining>
+			<Plants>-3</Plants>
+			<Crafting>-2</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">Immunity</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Cooking</li>
+			<li>Social</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWild</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>GiantWrestler</defName>
+		<title>Giant Wrestler</title>
+		<titleShort>giant wrestler</titleShort>
+		<description>In ssireum, the biggest game of giants, [PAWN_nameDef] is like a professional!.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Melee>4</Melee>
+			<Social>2</Social>
+			<Mining>-2</Mining>
+			<Plants>-2</Plants>
+			<Crafting>-4</Crafting>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>Brawler</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Cooking</li>
+			<li>Hauling</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>GiantChampion</defName>
+		<title>Giant Champion</title>
+		<titleShort>giant champion</titleShort>
+		<description>[PAWN_nameDef] is a veteran who participated in the war against many tribes.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Construction>3</Construction>
+			<Melee>6</Melee>
+			<Crafting>-2</Crafting>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="2">Nerves</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Animals</li>
+			<li>Cleaning</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>ThrumboSlayer</defName>
+		<title>Thrumbo Slayer</title>
+		<titleShort>thrumbo slayer</titleShort>
+		<description>[PAWN_nameDef] is the great Thrumbo Massacre that killed several Thrumbo.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>6</Shooting>
+			<Melee>8</Melee>
+			<Crafting>-2</Crafting>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName>MonsterHunter</defName>
+				<chance>100</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Intellectual</li>
+			<li>Animals</li>
+			<li>Artistic</li>
+			<li>Caring</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantChampion</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+	
+	<AlienRace.AlienBackstoryDef ParentName="GiantBackStory">
+		<defName>NomadicWarrior</defName>
+		<title>Nomadic Warrior</title>
+		<titleShort>nomadic warrior</titleShort>
+		<description>[PAWN_nameDef] is a warrior of giants living nomadic lives.</description>
+		<slot>Adulthood</slot>
+		<skillGains>
+			<Shooting>4</Shooting>
+			<Melee>2</Melee>
+			<Mining>-2</Mining>
+			<Plants>-2</Plants>
+			<Crafting>-2</Crafting>
+			<Cooking>-4</Cooking>
+		</skillGains>
+		<forcedTraitsChance>
+			<li>
+				<defName Degree="1">NaturalMood</defName>
+				<chance>65</chance>
+			</li>
+		</forcedTraitsChance>
+		<workDisables>		
+			<li>Caring</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>GiantStory</li>
+			<li>GiantWarrior</li>
+			<li>GiantHunter</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+
+
+</Defs>

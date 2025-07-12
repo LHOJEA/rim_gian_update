@@ -7,4 +7,11 @@
 		<li IfModActive="Ludeon.RimWorld.Biotech">Giant_Biotech1.5</li>
 		<li IfModActive="Ludeon.RimWorld.Anomaly">Giant_Anomaly1.5</li>
 	</v1.5>
+	<v1.6>
+		<li>1.6</li>
+		<li>Contents</li>
+		<li IfModActive="Ludeon.Rimworld.Royalty">Giant_Royalty1.6</li>
+		<li IfModActive="Ludeon.RimWorld.Biotech">Giant_Biotech1.6</li>
+		<li IfModActive="Ludeon.RimWorld.Anomaly">Giant_Anomaly1.6</li>
+	</v1.6>
 </loadFolders>

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- 거인 충각 -->
+    <ThingDef ParentName="GiantBaseMelee_Quality">
+		<defName>GI_Drill</defName>
+		<label>giant drill</label>
+		<techLevel>Spacer</techLevel>
+		<description>A giant hand drill designed exclusively for giants. Shields attached for use in combat effectively prevent attacks.</description>
+		<graphicData>
+			<texPath>Giant/Weapons/Spacer/GI_Drill</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>3.0</drawSize>
+		</graphicData>
+		<uiIconScale>0.62</uiIconScale>
+		<costList>
+			 <Uranium>240</Uranium>
+			 <Plasteel>260</Plasteel>
+			 <ComponentIndustrial>6</ComponentIndustrial>
+		</costList>
+		<weaponTags>
+			<li>Giant_Melee</li>
+		</weaponTags>
+		<statBases>
+			<WorkToMake>106000</WorkToMake>
+			<Mass>38</Mass>
+			<MaxHitPoints>600</MaxHitPoints>
+			<Flammability>0.5</Flammability>
+			<EquipDelay>8</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.2</MoveSpeed>
+			<IncomingDamageFactor>-0.15</IncomingDamageFactor>
+			<MiningSpeed>0.25</MiningSpeed>
+			<MiningYield>0.1</MiningYield>
+		</equippedStatOffsets>
+		<equippedAngleOffset>-50</equippedAngleOffset>
+		<burnableByRecipe>true</burnableByRecipe>
+		<tools>
+			<li>
+				<label>drill bit</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>12</power>
+				<armorPenetration>0.95</armorPenetration>
+				<cooldownTime>0.2</cooldownTime>
+				<extraMeleeDamages>
+                    <li>
+                        <def>EMP</def>
+                        <amount>9</amount>
+                    </li>
+                </extraMeleeDamages>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>DeepDrilling</researchPrerequisite>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+			<skillRequirements>
+			    <Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="GiantBaseRange">
+		<defName>GI_GiantSlugCannon</defName>
+		<label>giant SlugCannon</label>
+		<techLevel>Spacer</techLevel>
+		<description>A giant cannon built exclusively for giants. Smaller races modified heavy automatic turrets to create it. It takes a long time to fire, has terrible accuracy, and is quite cumbersome, but once it starts shooting, it can destroy anything.</description>
+		<graphicData>
+			<texPath>Giant/Weapons/Spacer/GI_GiantSlugCannon</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>3.5</drawSize>
+		</graphicData>
+		<uiIconScale>0.62</uiIconScale>
+		<costList>
+			<Steel>350</Steel>
+			<Plasteel>300</Plasteel>
+			<Uranium>120</Uranium>
+			<ComponentIndustrial>6</ComponentIndustrial>
+		</costList>
+		<weaponTags>
+			<li>Giant_Ranged</li>
+		</weaponTags>
+		<!-- <soundInteract>Interact_Rifle</soundInteract> -->
+		<statBases>
+			<Mass>40</Mass>
+			<WorkToMake>108000</WorkToMake>
+			<AccuracyTouch>0.28</AccuracyTouch>
+			<AccuracyShort>0.4</AccuracyShort>
+			<AccuracyMedium>0.5</AccuracyMedium>
+			<AccuracyLong>0.72</AccuracyLong>
+			<RangedWeapon_Cooldown>7</RangedWeapon_Cooldown>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-1.4</MoveSpeed>
+		</equippedStatOffsets>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_TurretSniper</defaultProjectile>
+				<burstShotCount>1</burstShotCount>
+				<warmupTime>3.8</warmupTime>
+				<minRange>6</minRange>
+				<range>50</range>
+				<soundCast>Shot_TurretSniper</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>18</muzzleFlashScale>
+			</li>
+		</verbs>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+				<li>Blunt</li>
+				</capacities>
+				<power>17</power>
+				<cooldownTime>3.2</cooldownTime>
+			</li>
+			<li>
+				<label>barrel</label>
+				<capacities>
+				<li>Blunt</li>
+				<li>Poke</li>
+				</capacities>
+				<power>25</power>
+				<cooldownTime>4.8</cooldownTime>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>SniperTurret</researchPrerequisite>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+			<skillRequirements>
+			    <Crafting>12</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+</Defs>
