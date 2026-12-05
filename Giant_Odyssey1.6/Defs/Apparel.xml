@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+<!-- 거인 선외활동 헬멧 -->
+    <ThingDef ParentName="GI_HatBase">
+        <defName>GI_EVAHelmet</defName>
+        <description>A helmet that efficiently recycles the giant user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. recycling process is not perfectly efficient, the wearer must periodically return to a pressurized environment.</description>
+        <label>giant EVA helmet</label>
+        <recipeMaker>
+            <researchPrerequisite>OrbitalTech</researchPrerequisite>
+            <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+            <displayPriority>235</displayPriority>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Smith</effectWorking>
+            <soundWorking>Recipe_Smith</soundWorking>
+			<recipeUsers Inherit="false">
+                <li>TableMachining</li>
+			    <li>FabricationBench</li>
+			</recipeUsers>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Giant/Apparel/EvaHelmet/GI_EvaHelmet</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <uiIconScale>1.3</uiIconScale>
+        <techLevel>Industrial</techLevel>
+        <costList>
+            <ComponentIndustrial>5</ComponentIndustrial>
+            <Steel>150</Steel>
+        </costList>
+        <statBases>
+            <MaxHitPoints>230</MaxHitPoints>
+            <WorkToMake>17000</WorkToMake>
+            <Mass>2.3</Mass>
+            <Flammability>0.4</Flammability>
+            <ArmorRating_Sharp>0.64</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.38</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.67</ArmorRating_Heat>
+            <Insulation_Cold>6</Insulation_Cold>
+            <Insulation_Heat>4</Insulation_Heat>
+            <EquipDelay>4</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+            <VacuumResistance>0.69</VacuumResistance>
+        </equippedStatOffsets>
+        <apparel>
+            <countsAsClothingForNudity>false</countsAsClothingForNudity>
+            <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+            <immuneToToxGasExposure>true</immuneToToxGasExposure>
+            <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+            <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+            <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+            <bodyPartGroups>
+                <li>FullHead</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Giant/Apparel/EvaHelmet/GI_EvaHelmet</wornGraphicPath>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+            <tags>
+                <li>GiantStory</li>
+            </tags>
+            <forceEyesVisibleForRotations>
+                <li>1</li>
+                <li>2</li>
+                <li>3</li>
+            </forceEyesVisibleForRotations>
+            <defaultOutfitTags>
+                <li>Spacefarer</li>
+            </defaultOutfitTags>
+        </apparel>
+        <tradeTags>
+            <li>Armor</li>
+        </tradeTags>
+    </ThingDef>
+
+<!-- 거인 선외활동 장갑헬멧 -->
+    <!-- <ThingDef ParentName="GI_HatBase">
+        <defName>GI_EVAArmorHelmet</defName>
+        <description>A helmet that efficiently recycles the giant user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. The thick front sun visor and reinforced frame are intended to protect against intense light and radiation, but they also provide substantial physical protection. recycling process is not perfectly efficient, the wearer must periodically return to a pressurized environment.</description>
+        <label>giant EVA armor helmet</label>
+        <recipeMaker>
+            <researchPrerequisite>OrbitalTech</researchPrerequisite>
+            <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+            <displayPriority>235</displayPriority>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Smith</effectWorking>
+            <soundWorking>Recipe_Smith</soundWorking>
+			<recipeUsers Inherit="false">
+                <li>TableMachining</li>
+			    <li>FabricationBench</li>
+			</recipeUsers>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Giant/Apparel/ChildPotHelmet/GI_ChildPotHelmet</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.76</drawSize>
+        </graphicData>
+        <techLevel>Industrial</techLevel>
+        <costList>
+            <ComponentIndustrial>5</ComponentIndustrial>
+            <Steel>230</Steel>
+            <Plasteel>30</Plasteel>
+            <Uranium>10</Uranium>
+        </costList>
+        <statBases>
+            <MaxHitPoints>860</MaxHitPoints>
+            <WorkToMake>21000</WorkToMake>
+            <Mass>6.8</Mass>
+            <Flammability>0.4</Flammability>
+            <ArmorRating_Sharp>0.98</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.66</ArmorRating_Heat>
+            <Insulation_Cold>6</Insulation_Cold>
+            <Insulation_Heat>4</Insulation_Heat>
+            <EquipDelay>4</EquipDelay>
+        </statBases>
+        <apparel>
+            <countsAsClothingForNudity>false</countsAsClothingForNudity>
+            <developmentalStageFilter>Child, Adult</developmentalStageFilter>
+            <immuneToToxGasExposure>true</immuneToToxGasExposure>
+            <canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+            <canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+            <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+            <bodyPartGroups>
+                <li>FullHead</li>
+				<li>Neck</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Giant/Apparel/ChildPotHelmet/GI_ChildPotHelmet_Child</wornGraphicPath>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+            <tags>
+                <li>GiantStory</li>
+            </tags>
+            <defaultOutfitTags>
+                <li>Spacefarer</li>
+            </defaultOutfitTags>
+        </apparel>
+        <tradeTags>
+            <li>Armor</li>
+        </tradeTags>
+    </ThingDef> -->
+
+<!-- 거인 선외활동복 -->
+    <ThingDef ParentName="GI_ApparelBase">
+        <defName>GI_EVAsuit</defName>
+        <description>A protective full body suit that keeps the giant safe in the vacuum of space. Made from multiple layers, it is durable—but not as protective as power armor. The suit restricts the wearer's movement, considerably reducing their speed.</description>
+        <label>Giant EVA suit</label>
+		<recipeMaker>
+            <researchPrerequisite>OrbitalTech</researchPrerequisite>
+            <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+            <displayPriority>235</displayPriority>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Smith</effectWorking>
+            <soundWorking>Recipe_Smith</soundWorking>
+			<recipeUsers Inherit="false">
+                <li>TableMachining</li>
+			    <li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+        <graphicData>
+            <texPath>Giant/Apparel/EvaSuit/GI_EvaSuit</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.5</drawSize>
+        </graphicData>
+		<techLevel>Industrial</techLevel>
+        <costList>
+            <ComponentIndustrial>4</ComponentIndustrial>
+            <Steel>150</Steel>
+            <Plasteel>60</Plasteel>
+            <Cloth>50</Cloth>
+        </costList>
+        <statBases>
+            <MaxHitPoints>600</MaxHitPoints>
+            <WorkToMake>55000</WorkToMake>
+            <Mass>18</Mass>
+            <Flammability>0.4</Flammability>
+            <ArmorRating_Sharp>0.63</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.34</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.68</ArmorRating_Heat>
+            <Insulation_Cold>90</Insulation_Cold>
+            <Insulation_Heat>15</Insulation_Heat>
+            <EquipDelay>14</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>-1.25</MoveSpeed>
+            <VacuumResistance>0.32</VacuumResistance>
+        </equippedStatOffsets>
+        <thingCategories>
+            <li>ApparelArmor</li>
+        </thingCategories>
+        <tradeTags>
+            <li>Clothing</li>
+            <li>Armor</li>
+        </tradeTags>
+        <apparel>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Neck</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Giant/Apparel/EvaSuit/GI_EvaSuit</wornGraphicPath>
+            <useWornGraphicMask>true</useWornGraphicMask>
+            <layers>
+                <li>Middle</li>
+            </layers>
+            <defaultOutfitTags>
+                <li>Spacefarer</li>
+            </defaultOutfitTags>
+            <tags>
+                <li>GiantStory</li>
+            </tags>
+            <useDeflectMetalEffect>true</useDeflectMetalEffect>
+            <soundWear>Wear_PowerArmor</soundWear>
+            <soundRemove>Remove_PowerArmor</soundRemove>
+        </apparel>
+    </ThingDef>
+
+<!-- 거인 아이 선외활동복 -->
+    <ThingDef ParentName="ApparelBase" MayRequire="Ludeon.RimWorld.Biotech">
+        <defName>GI_EVAsuitChildren</defName>
+        <label>giant kid EVA suit</label>
+        <description>A protective suit designed for giant children. It keeps the user safe in the vacuum of space.</description>
+        <recipeMaker>
+            <researchPrerequisite>OrbitalTech</researchPrerequisite>
+            <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+            <displayPriority>235</displayPriority>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Smith</effectWorking>
+            <soundWorking>Recipe_Smith</soundWorking>
+			<recipeUsers Inherit="false">
+                <li>TableMachining</li>
+			    <li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+        <graphicData>
+            <texPath>Giant/Apparel/EvaSuitChildren/GI_EvaSuitChildren</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.7</drawSize>
+        </graphicData>
+        <techLevel>Industrial</techLevel>
+        <costList>
+            <ComponentIndustrial>3</ComponentIndustrial>
+            <Steel>80</Steel>
+            <Plasteel>30</Plasteel>
+            <Cloth>20</Cloth>
+        </costList>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToMake>33000</WorkToMake>
+            <Mass>8</Mass>
+            <Flammability>0.4</Flammability>
+            <ArmorRating_Sharp>0.58</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.68</ArmorRating_Heat>
+            <Insulation_Cold>90</Insulation_Cold>
+            <Insulation_Heat>15</Insulation_Heat>
+            <EquipDelay>14</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>-1.25</MoveSpeed>
+            <VacuumResistance>0.32</VacuumResistance>
+        </equippedStatOffsets>
+        <thingCategories>
+            <li>ApparelArmor</li>
+        </thingCategories>
+        <tradeTags>
+            <li>Clothing</li>
+            <li>Armor</li>
+        </tradeTags>
+        <apparel>
+            <developmentalStageFilter>Child</developmentalStageFilter>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Neck</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Giant/Apparel/EvaSuitChildren/GI_EvaSuitChildren</wornGraphicPath>
+            <layers Inherit="False">
+                <li>Middle</li>
+                <li>Shell</li>
+            </layers>
+            <tags>
+                <li>GiantStory</li>
+            </tags>
+            <defaultOutfitTags>
+                <li>Spacefarer</li>
+            </defaultOutfitTags>
+            <useDeflectMetalEffect>true</useDeflectMetalEffect>
+            <soundWear>Wear_PowerArmor</soundWear>
+            <soundRemove>Remove_PowerArmor</soundRemove>
+        </apparel>
+    </ThingDef>
+	
+<!-- EVA 추가장갑 -->
+	<!-- <ThingDef ParentName="GI_HatBase">
+        <defName>GI_EVAplate</defName>
+        <description>A protective armor plates attached to a non-powered exoskeleton for giants. They can be worn on their own, but their primary purpose is to reinforce the physical weaknesses of a giants space suit. Quite sturdy and quick to equip, though cumbersome to move in.</description>
+        <description>거인용 무동력 외골격에 부착된 보호 장갑판입니다. 그냥도 걸칠 수 있지만 이것의 본래 목적은 거인 우주복의 물리적 취약함을 보완하는 것입니다. 상당히 튼튼하고 빨리 입을 수 있지만 움직이기 거추장스럽습니다.</description>
+        <label>Giant EVA Exoskeleton plate</label>
+		<recipeMaker>
+            <unfinishedThingDef>UnfinishedArmor</unfinishedThingDef>
+            <researchPrerequisite>PlateArmor</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+			<recipeUsers Inherit="false">
+			    <li>ElectricSmithy</li>
+                <li>FueledSmithy</li>
+			</recipeUsers>
+		</recipeMaker>
+        <graphicData>
+            <texPath>Giant/Apparel/Mechashell/GI_Mechashell</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <uiIconScale>1.6</uiIconScale>
+		<techLevel>Industrial</techLevel>
+        <costList>
+            <ComponentIndustrial>8</ComponentIndustrial>
+            <Steel>100</Steel>
+        </costList>
+        <costStuffCount>180</costStuffCount>
+        <stuffCategories>
+            <li>Metallic</li>
+			<li>Woody</li>
+        </stuffCategories>
+        <statBases>
+            <MaxHitPoints>580</MaxHitPoints>
+            <WorkToMake>36000</WorkToMake>
+            <Mass>13</Mass>
+            <StuffEffectMultiplierArmor>0.8</StuffEffectMultiplierArmor>
+			<ArmorRating_Sharp>0.12</ArmorRating_Sharp>
+			<ArmorRating_Blunt>0.07</ArmorRating_Blunt>
+			<EquipDelay>4</EquipDelay>
+        </statBases>
+		<equippedStatOffsets>
+		    <MoveSpeed>-0.8</MoveSpeed>
+		</equippedStatOffsets>
+		<thingCategories>
+		    <li>ApparelArmor</li>
+		</thingCategories>
+        <tradeTags>
+            <li>Armor</li>
+        </tradeTags>
+        <apparel>
+            <bodyPartGroups>
+                <li>Shoulders</li>
+				<li>Neck</li>
+				<li>Torso</li>
+                <li>Arms</li>
+				<li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Giant/Apparel/Mechashell/GI_Mechashell</wornGraphicPath>
+            <layers>
+                <li>Shell</li>
+            </layers>
+            <defaultOutfitTags>
+                <li>Soldier</li>
+            </defaultOutfitTags>
+            <tags>
+                <li>GiantStory</li>
+            </tags>
+        </apparel>
+    </ThingDef> -->
+
+</Defs>

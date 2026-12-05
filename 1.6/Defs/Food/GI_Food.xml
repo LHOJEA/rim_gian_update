@@ -245,7 +245,7 @@
     </ingestible>
   </ThingDef>
 
-  <ThingDef ParentName="OrganicProductBase">
+  <!-- <ThingDef ParentName="OrganicProductBase">
     <defName>GiantFoodLump</defName>
     <label>lump of food</label>
     <description>A crude lump of food, made by roughly crushing and mashing ingredients together. Hair, shells, and bones are not removed. It’s extremely quick to prepare and uses nearly the entire ingredient, making it abundant—but the mashed state causes it to spoil rather quickly. Giants swallow it without issue, but to anyone with a normal palate, it would be considered garbage or animal feed. Most would rather eat the raw ingredients than touch this.</description>
@@ -283,6 +283,6 @@
         <rotDestroys>true</rotDestroys>
       </li>
     </comps>
-  </ThingDef>
+  </ThingDef> -->
 
 </Defs>

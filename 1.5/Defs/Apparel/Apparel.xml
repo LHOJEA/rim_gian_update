@@ -1362,7 +1362,7 @@
 <!-- 요툰 그란트아머 풀드런(견갑) -->
     <ThingDef ParentName="GI_HatBase">
         <defName>GI_JotunPauldron</defName>
-        <description>두터운 판금으로 만들어진 장엄한 거인 견갑입니다. 용의 발톱과 이빨처럼 솟은 가시 장식은 착용자를 더욱 위압적이게 하며 방어에도 효과적입니다.</description>
+        <description>A majestic pair of giant pauldrons forged from thick plate armor. Adorned with jagged spikes that rise like a dragon’s claws and fangs, they enhance the wearer’s imposing presence while also serving as effective defense.</description>
         <label>Jotun Pauldron</label>
 		<recipeMaker>
             <unfinishedThingDef>UnfinishedArmor</unfinishedThingDef>

@@ -10,7 +10,6 @@
       <MoveSpeed>4.8</MoveSpeed>
       <MarketValue>1250</MarketValue>
       <ComfyTemperatureMin>-68</ComfyTemperatureMin>
-      <ComfyTemperatureMin>40</ComfyTemperatureMin>
 	    <FilthRate>25</FilthRate>
 	    <CaravanRidingSpeedFactor>1.3</CaravanRidingSpeedFactor>
       <Wildness>0.8</Wildness>

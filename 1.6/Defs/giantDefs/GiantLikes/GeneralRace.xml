@@ -289,22 +289,6 @@
 
 		<!--텍스처경로-->
 		<graphicPaths>
-			<!-- <head>
-				<path>Giant/Giantlike/Heads/</path>
-				<headtypeGraphics>
-					<Female_Average1>Giant/Giantlike/Heads/Female_Average</Female_Average1>
-					<Female_Average2>Giant/Giantlike/Heads/Female_Average2</Female_Average2>
-					<Male_Average1>Giant/Giantlike/Heads/Male_Average</Male_Average1>
-					<Male_Average2>Giant/Giantlike/Heads/Male_Average2</Male_Average2>
-				</headtypeGraphics>
-				<extendedGraphics>
-					<Age For="HumanlikeBaby">Giant/Giantlike/Heads/Baby/Female_Average</Age>
-					<Age For="HumanlikeChild_Giant">Giant/Giantlike/Male/Baby/Male_Average</Age>
-					<Gender For="Female">Giant/Giantlike/Heads/Female_Average</Gender>
-					<Gender For="Male">Giant/Giantlike/Heads/Male_Average</Gender>
-					<Hediff MayRequire="Ludeon.RimWorld.Anomaly" For="Ghoul">Giant/Giantlike/Heads/Child/Female_Average1</Hediff>
-				</extendedGraphics>
-			</head> -->
 			<head>
 				<path>Giant/Giantlike/Heads/Female_Average</path>
 				<extendedGraphics>
@@ -313,6 +297,7 @@
 						<extendedGraphics>
 							<Hediff MayRequire="Ludeon.RimWorld.Anomaly" For="Ghoul">Giant/Giantlike/Heads/Giant_AverageGH</Hediff>
 							<Age For="HumanlikeBaby" MayRequire="Ludeon.RimWorld.Biotech">Giant/Giantlike/Heads/Baby/Female_Average</Age>
+							<Age For="HumanlikeChild_Giant" MayRequire="Ludeon.RimWorld.Biotech">Giant/Giantlike/Heads/Baby/Female_Average</Age>
 						</extendedGraphics>
 					</Gender>
 					<Gender For="Male">
@@ -320,6 +305,7 @@
 						<extendedGraphics>
 							<Hediff MayRequire="Ludeon.RimWorld.Anomaly" For="Ghoul">Giant/Giantlike/Heads/Giant_AverageGH</Hediff>
 							<Age For="HumanlikeBaby" MayRequire="Ludeon.RimWorld.Biotech">Giant/Giantlike/Heads/Baby/Male_Average</Age>
+							<Age For="HumanlikeChild_Giant" MayRequire="Ludeon.RimWorld.Biotech">Giant/Giantlike/Heads/Baby/Male_Average</Age>
 						</extendedGraphics>
 					</Gender>
 				</extendedGraphics>
@@ -391,40 +377,6 @@
 					</Gender>
 				</extendedGraphics>
 			</body>
-			<!-- <body>
-				<extendedGraphics>
-					<Age For="HumanlikeBaby">
-						<extendedGraphics>
-							<Gender For="Female"><path>Giant/Giantlike/Bodies/Naked_Baby</path></Gender>
-							<Gender For="Male"><path>Giant/Giantlike/Bodies/Naked_Baby</path></Gender>
-						</extendedGraphics>
-					</Age>
-					<Age For="HumanlikeChild_Giant">
-						<extendedGraphics>
-							<Gender For="Female"><path>Giant/Giantlike/Bodies/Naked_Baby</path></Gender>
-							<Gender For="Male"><path>Giant/Giantlike/Bodies/Naked_Baby</path></Gender>
-						</extendedGraphics>
-					</Age>
-					<Age For="HumanlikePreTeenager_Giant">
-						<extendedGraphics>
-							<Gender For="Female"><path>Giant/Giantlike/Bodies/Naked_GiantChildF</path></Gender>
-							<Gender For="Male"><path>Giant/Giantlike/Bodies/Naked_GiantChildM</path></Gender>
-						</extendedGraphics>
-					</Age>
-					<Age For="HumanlikeTeenager_Giant">
-						<extendedGraphics>
-							<Gender For="Female"><path>Giant/Giantlike/Bodies/Naked_GiantChildF</path></Gender>
-							<Gender For="Male"><path>Giant/Giantlike/Bodies/Naked_GiantChildM</path></Gender>
-						</extendedGraphics>
-					</Age>
-					<Age For="HumanlikeAdult_Giant">
-						<extendedGraphics>
-							<Gender For="Female"><path>Giant/Giantlike/Bodies/Naked_GiantF</path></Gender>
-							<Gender For="Male"><path>Giant/Giantlike/Bodies/Naked_GiantM</path></Gender>
-						</extendedGraphics>
-					</Age>
-				</extendedGraphics>
-			</body> -->
 			<skeleton>Giant/Giantlike/Bodies/Dessicated/Dessicated</skeleton>
 			<skull>Giant/Giantlike/Bodies/Dessicated/Dessicated_Skull</skull>
 			<stump>Giant/Giantlike/Stump/Giant_Stump</stump>
@@ -528,6 +480,11 @@
 				<li MayRequire="Ludeon.RimWorld.Biotech">GI_ChildApp</li>
 				<li MayRequire="Ludeon.RimWorld.Biotech">GI_ChildWinterCloak</li>
 				<li MayRequire="Ludeon.RimWorld.Biotech">GI_ChildPotHelmet</li>
+				<li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAHelmet</li>
+				<!-- <li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAArmorHelmet</li> -->
+				<li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAsuit</li>
+				<li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAsuitChildren</li>
+				<!-- <li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAplate</li> -->
 			</apparelList>
 			<whiteApparelList>
 				<li>Apparel_ShieldBelt</li>
