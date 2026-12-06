@@ -39,7 +39,7 @@
 	
 	<GI_Rockpillar_Marble.label>Pilar de mármore</GI_Rockpillar_Marble.label>
 	<GI_Rockpillar_Marble.description>É o que seria considerado um pilar de granito por humano. Slinging Pilar é um jogo popular entre os gigantes.</GI_Rockpillar_Marble.description>
-	<GI_Rockpillar_Marble_Throw.label>Rockpillar</GI_Rockpillar_Marble_Throw.label>
+	<GI_Rockpillar_Marble_Thrown.label>Rockpillar</GI_Rockpillar_Marble_Thrown.label>
 	<GI_Rockpillar_Marble.tools.0.label>Pillar</GI_Rockpillar_Marble.tools.0.label>
 	
 

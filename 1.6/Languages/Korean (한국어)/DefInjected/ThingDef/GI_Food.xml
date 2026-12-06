@@ -19,4 +19,6 @@
 	<MammothCheese.label>맘모스 치즈</MammothCheese.label>
 	<MammothCheese.description>동물의 젖을 거인 고유의 방식으로 숙성시킨 황홀한 맛을 지킨 음식입니다.</MammothCheese.description>
 	
+  <GiantFoodLump.label>으깬 식재료 덩어리</GiantFoodLump.label>
+  <GiantFoodLump.description>날재료를 으깨 작은 덩어리로 만든 거친 비상식입니다. 준비가 빠르고 재료 대부분을 쓸 수 있지만 금방 상하고, 대다수는 맛을 참기 힘들어합니다.</GiantFoodLump.description>
 </LanguageData>

@@ -66,8 +66,11 @@
 	<GI_JotunHammerAndShield.tools.2.label>배쉬</GI_JotunHammerAndShield.tools.2.label>
 	
 	
-	<JotunShieldBurner.label>요툰 실드 화염방사</JotunShieldBurner.label>
-	<JotunShieldBurner.description>충전된 가연성 연료를 고압으로 분사하여 거대한 원추형의 불꽃을 일으킵니다.</JotunShieldBurner.description>
 
 
+	<GI_MetalLongSword.label>거인 날붙이</GI_MetalLongSword.label>
+	<GI_MetalLongSword.description>거인 전사와 잡일꾼들이 사용하는 실용적인 날붙이입니다. 거인의 다른 무기만큼 육중하지도, 위력적이지도 않습니다. 한 번의 강력한 일격보다는 무언가를 빠르게 해체하거나 베고 찌르는 데 적합한 무기 겸 도구입니다.</GI_MetalLongSword.description>
+	<GI_MetalLongSword.tools.0.label>손잡이</GI_MetalLongSword.tools.0.label>
+	<GI_MetalLongSword.tools.1.label>칼날</GI_MetalLongSword.tools.1.label>
+	<GI_MetalLongSword.tools.2.label>칼끝</GI_MetalLongSword.tools.2.label>
 </LanguageData>

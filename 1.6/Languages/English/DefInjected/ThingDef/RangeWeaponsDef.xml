@@ -3,7 +3,7 @@
 
 	<GI_Jackstones.label>Granite Jackstones</GI_Jackstones.label>
 	<GI_Jackstones.description>A "little" pieces of stony that Giants play with. For regular-sized folks, they are rocks size of their heads.</GI_Jackstones.description>
-	<GI_Jackstones_Thrown.label>Jackstone</GI_Jackstones_Thrown.label>
+	<GI_CrudeJackstones_Thrown.label>Jackstone</GI_CrudeJackstones_Thrown.label>
 	<GI_Jackstones.tools.0.label>Stonefist</GI_Jackstones.tools.0.label>
 
 
@@ -43,7 +43,7 @@
 	
 	<GI_Rockpillar_Marble.label>Marble Pillar</GI_Rockpillar_Marble.label>
 	<GI_Rockpillar_Marble.description>It is what would be considered to be a granite pillar by human. Pillar slinging is a popular game amongst Giants.</GI_Rockpillar_Marble.description>
-	<GI_Rockpillar_Marble_Throw.label>Rockpillar</GI_Rockpillar_Marble_Throw.label>
+	<GI_Rockpillar_Marble_Thrown.label>Rockpillar</GI_Rockpillar_Marble_Thrown.label>
 	<GI_Rockpillar_Marble.tools.0.label>Pillar</GI_Rockpillar_Marble.tools.0.label>
 
 

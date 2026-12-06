@@ -36,4 +36,10 @@
 	<Make_MegaCandyBarBulk.label>메가 캔디바x4 제작</Make_MegaCandyBarBulk.label>
 	<Make_MegaCandyBarBulk.description>메가 캔디바를 4개 만듭니다.</Make_MegaCandyBarBulk.description>
 	
+  <Make_GiantFoodLump.label>으깬 식재료 덩어리 만들기</Make_GiantFoodLump.label>
+  <Make_GiantFoodLump.description>날재료를 으깨 거친 비상식 한 묶음을 만듭니다.</Make_GiantFoodLump.description>
+  <Make_GiantFoodLump.jobString>으깬 식재료 덩어리 만드는 중.</Make_GiantFoodLump.jobString>
+  <Make_GiantFoodLumpBulk.label>으깬 식재료 덩어리x4 제작</Make_GiantFoodLumpBulk.label>
+  <Make_GiantFoodLumpBulk.description>날재료를 으깨 거친 비상식 네 묶음을 만듭니다.</Make_GiantFoodLumpBulk.description>
+  <Make_GiantFoodLumpBulk.jobString>으깬 식재료 덩어리 대량으로 만드는 중.</Make_GiantFoodLumpBulk.jobString>
 </LanguageData>

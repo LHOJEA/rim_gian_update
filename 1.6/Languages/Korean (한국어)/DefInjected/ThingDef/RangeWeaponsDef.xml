@@ -3,7 +3,7 @@
 
 	<GI_Jackstones.label>공깃돌</GI_Jackstones.label>
 	<GI_Jackstones.description>석재를 적당히 가공해 만든 거인들의 공깃돌입니다. 작은 종족들에겐 머리만한 돌덩이 입니다.</GI_Jackstones.description>
-	<GI_Jackstones_Thrown.label>공깃돌</GI_Jackstones_Thrown.label>
+	<GI_CrudeJackstones_Thrown.label>공깃돌</GI_CrudeJackstones_Thrown.label>
 	<GI_Jackstones.tools.0.label>돌주먹</GI_Jackstones.tools.0.label>
 
 
@@ -46,7 +46,7 @@
 	
 	<GI_Rockpillar_Marble.label>대리석 바위기둥</GI_Rockpillar_Marble.label>
 	<GI_Rockpillar_Marble.description>대리석으로 만든 인류의 건물기둥입니다. 바위기둥을 멀리 던지는건 거인들의 주요 놀이 입니다.</GI_Rockpillar_Marble.description>
-	<GI_Rockpillar_Marble_Throw.label>바위기둥</GI_Rockpillar_Marble_Throw.label>
+	<GI_Rockpillar_Marble_Thrown.label>바위기둥</GI_Rockpillar_Marble_Thrown.label>
 	<GI_Rockpillar_Marble.tools.0.label>기둥</GI_Rockpillar_Marble.tools.0.label>
 	
 	

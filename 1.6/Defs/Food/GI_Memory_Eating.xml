@@ -43,4 +43,36 @@
     </ThoughtDef>
   
 
+    <ThoughtDef>
+        <defName>AteGiantFoodLump</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>1</stackLimit>
+        <nullifyingTraits>
+            <li>Ascetic</li>
+        </nullifyingTraits>
+        <nullifyingGenes>
+            <li MayRequire="Ludeon.RimWorld.Biotech">RobustDigestion</li>
+        </nullifyingGenes>
+        <stages>
+            <li>
+                <label>ate a food lump</label>
+                <description>I would rather eat the ingredients raw or have nutrient paste than eat another one of these.</description>
+                <baseMoodEffect>-12</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
+    <ThoughtDef>
+        <defName>AteGiantFoodLump_Giant</defName>
+        <durationDays>1</durationDays>
+        <stackLimit>1</stackLimit>
+        <stages>
+            <li>
+                <label>ate a food lump</label>
+                <description>It's edible, but I'd rather have something else.</description>
+                <baseMoodEffect>-4</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
 </Defs>

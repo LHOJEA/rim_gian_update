@@ -285,4 +285,40 @@
     </comps>
   </ThingDef> -->
 
+  <ThingDef ParentName="GI_MealBase">
+    <defName>GiantFoodLump</defName>
+    <label>food lump</label>
+    <description>A coarse ration made by crushing raw ingredients into small lumps. Quick to prepare, it makes use of almost the whole ingredient. The result spoils quickly and tastes dreadful to most people.</description>
+    <tradeability>Buyable</tradeability>
+    <stackLimit>150</stackLimit>
+    <graphicData>
+      <texPath>Things/Item/StoneSoup</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <thingCategories Inherit="False">
+      <li>Foods</li>
+    </thingCategories>
+    <statBases>
+      <MarketValue>0.65</MarketValue>
+      <Mass>0.055</Mass>
+      <Nutrition>0.10</Nutrition>
+      <DeteriorationRate>2</DeteriorationRate>
+    </statBases>
+    <ingestible>
+      <foodType>Meal</foodType>
+      <preferability>MealAwful</preferability>
+      <maxNumToIngestAtOnce>150</maxNumToIngestAtOnce>
+      <tasteThought>AteGiantFoodLump</tasteThought>
+      <optimalityOffsetHumanlikes>-25</optimalityOffsetHumanlikes>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Rottable">
+        <daysToRotStart>1</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
+      </li>
+    </comps>
+  </ThingDef>
+
 </Defs>

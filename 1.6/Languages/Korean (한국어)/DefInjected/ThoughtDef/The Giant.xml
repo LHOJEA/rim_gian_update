@@ -10,4 +10,8 @@
   <AteMammothCheese.stages.0.label>맘모스치즈 섭취</AteMammothCheese.stages.0.label>
   <AteMammothCheese.stages.0.description>아...훌륭한 맛과 향이였어. 이 맛은 기억에 남겠어.</AteMammothCheese.stages.0.description>
   
+  <AteGiantFoodLump.stages.0.label>으깬 덩어리를 먹음</AteGiantFoodLump.stages.0.label>
+  <AteGiantFoodLump.stages.0.description>이런 걸 먹을 바에는 차라리 날것이나 영양죽을 먹는 편이 낫겠어.</AteGiantFoodLump.stages.0.description>
+  <AteGiantFoodLump_Giant.stages.0.label>으깬 덩어리를 먹음</AteGiantFoodLump_Giant.stages.0.label>
+  <AteGiantFoodLump_Giant.stages.0.description>못 먹을 정도는 아니지만, 기왕이면 다른 걸 먹고 싶은데.</AteGiantFoodLump_Giant.stages.0.description>
 </LanguageData>

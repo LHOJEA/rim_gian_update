@@ -327,7 +327,7 @@
     <label>make woodenjerky x4</label>
     <description>Make woodenjerky Bulk</description>
     <jobString>Making Bulk wooden jerky.</jobString>
-    <workAmount>250</workAmount>
+    <workAmount>1000</workAmount>
     <workSpeedStat>CookSpeed</workSpeedStat>
 	<requiredGiverWorkType>Cooking</requiredGiverWorkType>
     <effectWorking>Cook</effectWorking>
@@ -613,5 +613,75 @@
     </skillRequirements>
   </RecipeDef> -->
   
+
+  <RecipeDef Name="GI_FoodLumpRecipeBase" Abstract="True">
+    <workSpeedStat>CookSpeed</workSpeedStat>
+    <requiredGiverWorkType>Cooking</requiredGiverWorkType>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_CookMeal</soundWorking>
+    <allowMixingIngredients>true</allowMixingIngredients>
+    <recipeUsers>
+      <li>FueledStove</li>
+      <li>ElectricStove</li>
+    </recipeUsers>
+    <ingredientValueGetterClass>IngredientValueGetter_Nutrition</ingredientValueGetterClass>
+    <fixedIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>FoodRaw</li>
+      </categories>
+      <disallowedThingDefs>
+        <li>Meat_Human</li>
+        <li>Meat_Megaspider</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+    <workSkill>Cooking</workSkill>
+  </RecipeDef>
+
+  <RecipeDef ParentName="GI_FoodLumpRecipeBase">
+    <defName>Make_GiantFoodLump</defName>
+    <label>make food lumps</label>
+    <description>Crush raw ingredients into one batch of crude rations.</description>
+    <jobString>Making food lumps.</jobString>
+    <workAmount>220</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>FoodRaw</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <GiantFoodLump>34</GiantFoodLump>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="GI_FoodLumpRecipeBase">
+    <defName>Make_GiantFoodLumpBulk</defName>
+    <label>make food lumps x4</label>
+    <description>Crush raw ingredients into four batches of crude rations.</description>
+    <jobString>Making food lumps in bulk.</jobString>
+    <workAmount>880</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>FoodRaw</li>
+          </categories>
+        </filter>
+        <count>4</count>
+      </li>
+    </ingredients>
+    <products>
+      <GiantFoodLump>136</GiantFoodLump>
+    </products>
+  </RecipeDef>
 
 </Defs>

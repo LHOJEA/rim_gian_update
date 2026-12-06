@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <FactionDef Abstract="True" Name="GI_PlayerFactionBase" Parent="FactionBase">
+  <FactionDef Abstract="True" Name="GI_PlayerFactionBase" ParentName="FactionBase">
     <settlementTexturePath>Icon/GI_Icon</settlementTexturePath>
   </FactionDef>
 
@@ -45,7 +45,7 @@
 		<commonality>0.05</commonality>
 	  </li>
     </backstoryFilters>
-	  <raidLootValueFromPointsCurve><!-- 1.3에선 지정해주지 않으면 경고메세지가 뜸-->
+	  <raidLootValueFromPointsCurve Inherit="False"><!-- 1.3에선 지정해주지 않으면 경고메세지가 뜸-->
       <points>
         <li>(35,     15)</li>
         <li>(100,   120)</li>

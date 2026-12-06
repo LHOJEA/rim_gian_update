@@ -445,6 +445,12 @@
 				<li>AteWoodenJerky</li>
 			</cannotReceiveThoughts>
 
+			<replacerList>
+				<li>
+					<original>AteGiantFoodLump</original>
+					<replacer>AteGiantFoodLump_Giant</replacer>
+				</li>
+			</replacerList>
 		</thoughtSettings>
 
 
@@ -483,7 +489,7 @@
 				<li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAHelmet</li>
 				<!-- <li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAArmorHelmet</li> -->
 				<li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAsuit</li>
-				<li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAsuitChildren</li>
+				<li MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">GI_EVAsuitChildren</li>
 				<!-- <li MayRequire="Ludeon.RimWorld.Odyssey">GI_EVAplate</li> -->
 			</apparelList>
 			<whiteApparelList>
@@ -495,6 +501,10 @@
 				<li>OrbitalTargeterBombardment</li>
 				<li>OrbitalTargeterPowerBeam</li>
 				<li>TornadoGenerator</li>
+				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_HeavyShield</li>
+				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackControl</li>
+				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackBandwidth</li>
+				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackTox</li>
 			</whiteApparelList>
 			<weaponList>
 				<li>GI_GiantClub</li>
@@ -502,6 +512,7 @@
 				<li>GI_MammothHammer</li>
 				<li>GI_ThrumboSpineBlade</li>
 				<li>GI_Cleaver</li>
+				<li>GI_MetalLongSword</li>
 				<li>GI_Hammer</li>
 				<li>GI_Jackstones</li>
 				<li>GI_Jackstones_granite</li>
@@ -517,10 +528,6 @@
 				<li>GI_Drill</li>
 				<li>GI_GiantSlugCannon</li>
 				<li>GI_ThrowingShot</li>
-				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_HeavyShield</li>
-				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackControl</li>
-				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackBandwidth</li>
-				<li MayRequire="Ludeon.RimWorld.Biotech">Apparel_PackTox</li>
 			</weaponList>
 
 			<!-- 음식제한 -->
