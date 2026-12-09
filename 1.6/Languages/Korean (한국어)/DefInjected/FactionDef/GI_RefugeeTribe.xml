@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_RefugeeTribe.label>피난 거인 부족</GI_RefugeeTribe.label>
+  <GI_RefugeeTribe.description>오래 머물 터전을 찾는 피난 거인들의 부족입니다. 이들의 대상은 주변 정착지와 식량, 가죽, 손수 만든 장비를 교역합니다.</GI_RefugeeTribe.description>
+  <GI_RefugeeTribe.leaderTitle>족장</GI_RefugeeTribe.leaderTitle>
+  <GI_RefugeeTribe.pawnSingular>거인</GI_RefugeeTribe.pawnSingular>
+  <GI_RefugeeTribe.pawnsPlural>거인</GI_RefugeeTribe.pawnsPlural>
+</LanguageData>

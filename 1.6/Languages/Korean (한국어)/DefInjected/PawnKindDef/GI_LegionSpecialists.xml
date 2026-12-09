@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_LegionShockThrower.label>거인 군단 전격 투창병</GI_LegionShockThrower.label>
+  <GI_LegionShockThrower.description>강화 외피를 두르고 번개투창을 사용하는 거인 전문병입니다.</GI_LegionShockThrower.description>
+  <GI_LegionJotunEliteF.label>요툰 정예병</GI_LegionJotunEliteF.label>
+  <GI_LegionJotunEliteF.description>요툰 방어구를 갖추고 해머와 방패를 함께 쓰는 거인 정예병입니다.</GI_LegionJotunEliteF.description>
+  <GI_LegionJotunEliteM.label>요툰 정예병</GI_LegionJotunEliteM.label>
+  <GI_LegionJotunEliteM.description>요툰 방어구를 갖추고 해머와 방패를 함께 쓰는 거인 정예병입니다.</GI_LegionJotunEliteM.description>
+  <GI_LegionCyclops.label>사이클롭스 중장병</GI_LegionCyclops.label>
+  <GI_LegionCyclops.description>사이클롭스 방어구를 입고 타이탄검을 드는 거인 중장병입니다.</GI_LegionCyclops.description>
+  <GI_LegionBreaker.label>거인 군단 파쇄병</GI_LegionBreaker.label>
+  <GI_LegionBreaker.description>거인 드릴을 들고 전투에 나서는 드문 사이클롭스 전문병입니다.</GI_LegionBreaker.description>
+</LanguageData>

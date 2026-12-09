@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="TribeBase">
+    <defName>GI_RefugeeTribe</defName>
+    <label>giant refugee tribe</label>
+    <description>A tribe of giant refugees trying to build a lasting home. Their caravans exchange food, hides and hand-made equipment with neighboring settlements.</description>
+    <basicMemberKind>GI_RefugeeVillager</basicMemberKind>
+    <leaderTitle>chief</leaderTitle>
+    <pawnSingular>giant</pawnSingular>
+    <pawnsPlural>giants</pawnsPlural>
+    <techLevel>Neolithic</techLevel>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>3</maxConfigurableAtWorldCreation>
+    <displayInFactionSelection>true</displayInFactionSelection>
+    <naturalEnemy>false</naturalEnemy>
+    <permanentEnemy>false</permanentEnemy>
+    <canSiege>false</canSiege>
+    <factionIconPath>Icon/RG_Icon</factionIconPath>
+    <settlementTexturePath>Icon/RG_Icon</settlementTexturePath>
+    <fixedLeaderKinds Inherit="False">
+      <li>GI_RefugeeGuard</li>
+    </fixedLeaderKinds>
+    <caravanTraderKinds Inherit="False">
+      <li>Caravan_Neolithic_ShamanMerchant</li>
+      <li>GI_RefugeeGoods</li>
+      <li>GI_RefugeeSlaver</li>
+    </caravanTraderKinds>
+    <apparelStuffFilter Inherit="False">
+      <thingDefs>
+        <li>Cloth</li>
+        <li>Leather_Plain</li>
+        <li>Leather_Light</li>
+        <li>Leather_Heavy</li>
+      </thingDefs>
+    </apparelStuffFilter>
+    <maxPawnCostPerTotalPointsCurve Inherit="False">
+      <points>
+        <li>(0, 190)</li>
+        <li>(240, 245)</li>
+        <li>(500, 275)</li>
+        <li>(1000, 300)</li>
+        <li>(3500, 350)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <GI_RefugeeGuard>7</GI_RefugeeGuard>
+          <GI_RefugeeVillager>3</GI_RefugeeVillager>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <GI_RefugeeVillager>12</GI_RefugeeVillager>
+          <GI_RefugeeTrader>4</GI_RefugeeTrader>
+          <GI_RefugeeGuard>2</GI_RefugeeGuard>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <GI_RefugeeVillager>9</GI_RefugeeVillager>
+          <GI_RefugeeGuard>3</GI_RefugeeGuard>
+          <GI_RefugeeTrader>2</GI_RefugeeTrader>
+          <HC_WoollyMammoth>1</HC_WoollyMammoth>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement_RangedOnly</kindDef>
+        <options>
+          <GI_RefugeeGuard>1</GI_RefugeeGuard>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <GI_RefugeeTrader>1</GI_RefugeeTrader>
+        </traders>
+        <carriers>
+          <HC_WoollyMammoth>2</HC_WoollyMammoth>
+          <Muffalo>3</Muffalo>
+        </carriers>
+        <guards>
+          <GI_RefugeeGuard>3</GI_RefugeeGuard>
+          <GI_RefugeeVillager>1</GI_RefugeeVillager>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+</Defs>

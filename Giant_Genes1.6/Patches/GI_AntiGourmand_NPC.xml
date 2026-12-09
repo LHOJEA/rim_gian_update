@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/PawnKindDef[@Name="GI_NpcGiantBase"]/xenotypeSet/xenotypeChances</xpath>
+    <value>
+      <xenotypeChances>
+        <GianthcXenotype>0.95</GianthcXenotype>
+        <GianthcXenotype_AntiGourmand>0.05</GianthcXenotype_AntiGourmand>
+      </xenotypeChances>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName="HC_Giant"]/alienRace/raceRestriction/xenotypeList</xpath>
+    <value>
+      <li>GianthcXenotype_AntiGourmand</li>
+    </value>
+  </Operation>
+</Patch>

@@ -83,7 +83,7 @@
 	<!-- 거인 장갑헬멧 -->
 	<ThingDef ParentName="GI_HatBase">
         <defName>GI_Powerhelmet</defName>
-        <description>bbb.</description>
+        <description>An oversized reinforced helmet designed for giants. It protects the wearer from toxic substances.</description>
         <label>Cyclops Helmet</label>
 		<recipeMaker>
             <researchPrerequisite>PoweredArmor</researchPrerequisite>

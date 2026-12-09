@@ -64,8 +64,6 @@
   <GI_EVAHelmet.label>giant EVA helmet</GI_EVAHelmet.label>
   <GI_EVAHelmet.description>A helmet that efficiently recycles the giant user's oxygen, allowing them to breathe in the vacuum of space for hours at a time. recycling process is not perfectly efficient, the wearer must periodically return to a pressurized environment.</GI_EVAHelmet.description>
 
-  <GI_EVAsuit.label>Giant EVA suit</GI_EVAsuit.label>
-  <GI_EVAsuit.description>A protective full body suit that keeps the giant safe in the vacuum of space. Made from multiple layers, it is durable—but not as protective as power armor. The suit restricts the wearer's movement, considerably reducing their speed.</GI_EVAsuit.description>
 
   <GI_EVAsuitChildren.label>giant kid EVA suit</GI_EVAsuitChildren.label>
   <GI_EVAsuitChildren.description>A protective suit designed for giant children. It keeps the user safe in the vacuum of space.</GI_EVAsuitChildren.description>

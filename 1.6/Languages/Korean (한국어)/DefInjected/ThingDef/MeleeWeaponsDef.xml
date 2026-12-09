@@ -54,9 +54,9 @@
 	
 	<GI_Titansword.label>타이탄 검</GI_Titansword.label>
 	<GI_Titansword.description>거인에게 맞춤 제작된 5m를 넘는 거대한 양손검입니다. 산업기술로 만들어 졌지만, 엄청나게 크고, 두껍고, 무겁고, 조잡합니다.</GI_Titansword.description>
-	<GI_Titansword.0.label>몸체</GI_Titansword.0.label>
-	<GI_Titansword.1.label>칼날</GI_Titansword.1.label>
-	<GI_Titansword.2.label>칼끝</GI_Titansword.2.label>
+	<GI_Titansword.tools.0.label>몸체</GI_Titansword.tools.0.label>
+	<GI_Titansword.tools.1.label>칼날</GI_Titansword.tools.1.label>
+	<GI_Titansword.tools.2.label>칼끝</GI_Titansword.tools.2.label>
 
 
 	<GI_JotunHammerAndShield.label>요툰 해머 실드</GI_JotunHammerAndShield.label>

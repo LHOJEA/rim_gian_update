@@ -169,6 +169,8 @@
 				<li>GiantWarrior</li>
 				<li>GiantHunter</li>
 				<li>GiantChampion</li>
+                <li>GI_LegionApparel</li>
+                <li>GI_LegionUniform</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -239,6 +241,7 @@
             </defaultOutfitTags>
             <tags>
                 <li>GiantStory</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -620,6 +623,7 @@
                 <li>GiantStory</li>
 				<li>GiantWarrior</li>
 				<li>GiantHunter</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -677,8 +681,7 @@
             </defaultOutfitTags>
             <tags>
                 <li>GiantStory</li>
-				<li>GiantWarrior</li>
-				<li>GiantHunter</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -740,6 +743,7 @@
             <tags>
                 <li>GiantStory</li>
 				<li>GiantChampion</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -1114,6 +1118,7 @@
 				<li>GiantWarrior</li>
 				<li>GiantHunter</li>
 				<li>GiantChampion</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -1176,6 +1181,7 @@
 				<li>GiantWarrior</li>
 				<li>GiantHunter</li>
 				<li>GiantChampion</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -1233,6 +1239,7 @@
 				<li>GiantWarrior</li>
 				<li>GiantHunter</li>
 				<li>GiantChampion</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -1294,6 +1301,7 @@
             </defaultOutfitTags>
             <tags>
                 <li>GiantStory</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>
@@ -1358,6 +1366,7 @@
             </defaultOutfitTags>
             <tags>
                 <li>GiantStory</li>
+                <li>GI_LegionApparel</li>
             </tags>
         </apparel>
     </ThingDef>

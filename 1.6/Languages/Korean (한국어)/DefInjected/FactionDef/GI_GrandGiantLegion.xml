@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_GrandGiantLegion.label>대거인 군단</GI_GrandGiantLegion.label>
+  <GI_GrandGiantLegion.description>신병부터 동력 장갑을 갖춘 정예병까지 편제한 독립 거인 군단입니다. 외교와 교역에 응합니다.</GI_GrandGiantLegion.description>
+  <GI_GrandGiantLegion.leaderTitle>군단장</GI_GrandGiantLegion.leaderTitle>
+  <GI_GrandGiantLegion.pawnSingular>거인</GI_GrandGiantLegion.pawnSingular>
+  <GI_GrandGiantLegion.pawnsPlural>거인</GI_GrandGiantLegion.pawnsPlural>
+</LanguageData>

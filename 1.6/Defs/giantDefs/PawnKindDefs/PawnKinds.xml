@@ -34,6 +34,15 @@
   </PawnKindDef>
 
 
+  <PawnKindDef Name="GI_NpcGiantBase" ParentName="GIBasePawnKind" Abstract="True">
+    <useFactionXenotypes>false</useFactionXenotypes>
+    <xenotypeSet Inherit="False" MayRequire="Ludeon.RimWorld.Biotech">
+      <xenotypeChances>
+        <GianthcXenotype>1</GianthcXenotype>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+
   <!-- 플레이어 정착민 -->
   <PawnKindDef ParentName="GIBasePawnKind">
     <defName>GI_Tribal</defName>
@@ -66,7 +75,7 @@
   </PawnKindDef>
 
 <!-- 거인 노예 -->
-  <PawnKindDef ParentName="GIBasePawnKind">
+  <PawnKindDef ParentName="GI_NpcGiantBase">
     <defName>Gi_Slave</defName>
     <label>Giant Slave</label>
     <minGenerationAge>14</minGenerationAge>
@@ -98,7 +107,7 @@
   </PawnKindDef>
   
   <!-- 거인 전사 -->
-  <PawnKindDef ParentName="GIBasePawnKind">
+  <PawnKindDef ParentName="GI_NpcGiantBase">
     <defName>Gi_Warrior</defName>
     <label>Giant Warrior</label>
 	<combatPower>250</combatPower>
@@ -132,7 +141,7 @@
   </PawnKindDef>
   
   <!-- 거인 투척꾼 -->
-  <PawnKindDef ParentName="GIBasePawnKind">
+  <PawnKindDef ParentName="GI_NpcGiantBase">
     <defName>Gi_Thrower</defName>
     <label>Giant Thrower</label>
 	<combatPower>250</combatPower>
@@ -169,7 +178,7 @@
   </PawnKindDef>
   
   <!-- 거인 숙련전사 -->
-  <PawnKindDef ParentName="GIBasePawnKind">
+  <PawnKindDef ParentName="GI_NpcGiantBase">
     <defName>Gi_ExpertWarrior</defName>
     <label>Giant Expert Warrior</label>
 	<combatPower>350</combatPower>
@@ -201,7 +210,7 @@
   </PawnKindDef>
   
   <!-- 거인 숙련투척꾼 -->
-  <PawnKindDef ParentName="GIBasePawnKind">
+  <PawnKindDef ParentName="GI_NpcGiantBase">
     <defName>Gi_ExpertThrower</defName>
     <label>Giant Expert Thrower</label>
 	<combatPower>350</combatPower>
@@ -236,7 +245,7 @@
   </PawnKindDef>
   
   <!-- 거인 챔피언 -->
-  <PawnKindDef ParentName="GIBasePawnKind">
+  <PawnKindDef ParentName="GI_NpcGiantBase">
     <defName>Gi_Champion</defName>
     <label>Giant Champion</label>
 	<combatPower>500</combatPower>
@@ -267,5 +276,31 @@
     </backstoryFiltersOverride>
   </PawnKindDef>
   
+
+  <PawnKindDef ParentName="TribalBase">
+    <defName>Gi_HumanSlaveRaider</defName>
+    <label>human slave raider</label>
+    <description>A human captive forced to fight for the savage giants with crude tribal equipment.</description>
+    <race>Human</race>
+    <defaultFactionDef>SavageGiants</defaultFactionDef>
+    <isFighter>true</isFighter>
+    <combatPower>45</combatPower>
+    <minGenerationAge>18</minGenerationAge>
+    <useFactionXenotypes>false</useFactionXenotypes>
+    <itemQuality>Poor</itemQuality>
+    <gearHealthRange>0.25~0.9</gearHealthRange>
+    <apparelMoney>45~85</apparelMoney>
+    <weaponMoney>90~145</weaponMoney>
+    <initialWillRange>0~1</initialWillRange>
+    <initialResistanceRange>10~17</initialResistanceRange>
+    <weaponTags>
+      <li>NeolithicMeleeBasic</li>
+    </weaponTags>
+    <xenotypeSet Inherit="False" MayRequire="Ludeon.RimWorld.Biotech">
+      <xenotypeChances>
+        <Baseliner>1</Baseliner>
+      </xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
 
 </Defs>

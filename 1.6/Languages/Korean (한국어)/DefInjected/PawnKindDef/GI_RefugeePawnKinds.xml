@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_RefugeeVillager.label>피난 거인</GI_RefugeeVillager.label>
+  <GI_RefugeeVillager.description>식량을 구하고 부족의 터전을 함께 지키는 거인 정착민입니다.</GI_RefugeeVillager.description>
+  <GI_RefugeeGuard.label>피난 거인 호위병</GI_RefugeeGuard.label>
+  <GI_RefugeeGuard.description>가벼운 무장을 갖추고 부족의 행렬과 정착지를 지키는 거인입니다.</GI_RefugeeGuard.description>
+  <GI_RefugeeTrader.label>피난 거인 상인</GI_RefugeeTrader.label>
+  <GI_RefugeeTrader.description>주변 정착지와 교역하는 거인 대상의 우두머리입니다.</GI_RefugeeTrader.description>
+  <GI_RefugeeGiantSlave.label>매물로 나온 거인 노예</GI_RefugeeGiantSlave.label>
+  <GI_RefugeeGiantSlave.description>노예 상인이 거래하러 데려온 거인 포로입니다.</GI_RefugeeGiantSlave.description>
+</LanguageData>

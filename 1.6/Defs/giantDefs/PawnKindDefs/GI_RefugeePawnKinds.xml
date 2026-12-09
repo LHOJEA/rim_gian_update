@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef Name="GI_RefugeePawnBase" ParentName="GI_NpcGiantBase" Abstract="True">
+    <defaultFactionDef>GI_RefugeeTribe</defaultFactionDef>
+    <minGenerationAge>18</minGenerationAge>
+    <gearHealthRange>0.7~1</gearHealthRange>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>GiantStory</li>
+          <li>GiantWarrior</li>
+          <li>GiantHunter</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_RefugeePawnBase">
+    <defName>GI_RefugeeVillager</defName>
+    <label>giant refugee</label>
+    <description>A giant settler who helps the tribe forage and defend its home.</description>
+    <combatPower>190</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>140~330</apparelMoney>
+    <apparelTags>
+      <li>GiantWild</li>
+      <li>GiantWarrior</li>
+    </apparelTags>
+    <weaponMoney>160~440</weaponMoney>
+    <weaponTags>
+      <li>GiantWild</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_RefugeePawnBase">
+    <defName>GI_RefugeeGuard</defName>
+    <label>giant refugee guard</label>
+    <description>A lightly armed giant who escorts the tribe and defends its settlements.</description>
+    <combatPower>240</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>260~900</apparelMoney>
+    <apparelAllowHeadgearChance>0.4</apparelAllowHeadgearChance>
+    <apparelTags>
+      <li>GiantWarrior</li>
+      <li>GiantHunter</li>
+    </apparelTags>
+    <weaponMoney>280~1300</weaponMoney>
+    <weaponTags>
+      <li>GiantHunter</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_RefugeePawnBase">
+    <defName>GI_RefugeeTrader</defName>
+    <label>giant refugee trader</label>
+    <description>A giant caravan leader who trades with nearby settlements.</description>
+    <combatPower>190</combatPower>
+    <isFighter>false</isFighter>
+    <apparelMoney>260~550</apparelMoney>
+    <trader>true</trader>
+    <apparelTags>
+      <li>GiantWarrior</li>
+    </apparelTags>
+    <weaponMoney>160~400</weaponMoney>
+    <weaponTags>
+      <li>GiantWild</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_RefugeePawnBase">
+    <defName>GI_RefugeeGiantSlave</defName>
+    <label>giant slave for sale</label>
+    <description>A captive giant brought to market by a slaver.</description>
+    <combatPower>180</combatPower>
+    <isFighter>false</isFighter>
+    <apparelMoney>70~220</apparelMoney>
+    <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+    <gearHealthRange>0.4~0.85</gearHealthRange>
+    <apparelTags>
+      <li>GiantWild</li>
+    </apparelTags>
+  </PawnKindDef>
+</Defs>

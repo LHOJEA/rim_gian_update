@@ -60,6 +60,7 @@
 		<weaponTags>
 			<li>Giant_Melee</li>
 			<li>GiantWild</li>
+			<li>GiantWarrior</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>2500</WorkToMake>
@@ -329,6 +330,7 @@
 		</costList>
 		<weaponTags>
 			<li>Giant_Melee</li>
+			<li>GI_LegionWeapon</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>22000</WorkToMake>
@@ -400,7 +402,7 @@
 		<techLevel>Medieval</techLevel>
 		<weaponTags>
 			<li>Giant_Melee</li>
-			<li>GiantWarrior</li>
+			<li>GI_LegionWeapon</li>
 		</weaponTags>
 		<costStuffCount>220</costStuffCount>
 		<thingSetMakerTags>
@@ -476,6 +478,7 @@
 		</costList>
 		<weaponTags>
 			<li>Giant_Melee</li>
+			<li>GI_LegionHeavyWeapon</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>22000</WorkToMake>
@@ -553,6 +556,7 @@
 		</costList>
 		<weaponTags>
 			<li>Giant_Melee</li>
+			<li>GI_LegionHeavyWeapon</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>88000</WorkToMake>
@@ -633,6 +637,7 @@
 		</costList>
 		<weaponTags>
 			<li>Giant_Melee</li>
+			<li>GI_LegionTitanWeapon</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>65000</WorkToMake>
@@ -711,6 +716,7 @@
 		</costList>
 		<weaponTags>
 			<li>Giant_Melee</li>
+			<li>GI_LegionJotunWeapon</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>65000</WorkToMake>

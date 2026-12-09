@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="OutlanderFactionBase">
+    <defName>GI_GrandGiantLegion</defName>
+    <label>grand giant legion</label>
+    <description>An independent giant legion whose companies range from levy recruits to soldiers armed with powered armor. The legion is open to trade and diplomacy.</description>
+    <basicMemberKind>GI_LegionRecruit</basicMemberKind>
+    <leaderTitle>marshal</leaderTitle>
+    <pawnSingular>giant</pawnSingular>
+    <pawnsPlural>giants</pawnsPlural>
+    <techLevel>Spacer</techLevel>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>2</maxConfigurableAtWorldCreation>
+    <displayInFactionSelection>true</displayInFactionSelection>
+    <naturalEnemy>false</naturalEnemy>
+    <permanentEnemy>false</permanentEnemy>
+    <canSiege>false</canSiege>
+    <factionIconPath>Icon/GG_Icon</factionIconPath>
+    <settlementTexturePath>Icon/GG_Icon</settlementTexturePath>
+    <fixedLeaderKinds Inherit="False">
+      <li>GI_LegionMarshal</li>
+    </fixedLeaderKinds>
+    <xenotypeSet Inherit="False" MayRequire="Ludeon.RimWorld.Biotech" />
+    <caravanTraderKinds Inherit="False">
+      <li>GI_LegionSupplies</li>
+      <li>GI_LegionArms</li>
+      <li>GI_LegionRare</li>
+      <li>GI_LegionSlaver</li>
+    </caravanTraderKinds>
+    <apparelStuffFilter Inherit="False">
+      <thingDefs>
+        <li>Cloth</li>
+        <li>Leather_Plain</li>
+        <li>Leather_Light</li>
+        <li>Leather_Heavy</li>
+        <li>Steel</li>
+      </thingDefs>
+    </apparelStuffFilter>
+    <maxPawnCostPerTotalPointsCurve Inherit="False">
+      <points>
+        <li>(0, 300)</li>
+        <li>(450, 450)</li>
+        <li>(850, 540)</li>
+        <li>(1600, 750)</li>
+        <li>(2300, 960)</li>
+        <li>(3500, 1450)</li>
+        <li>(5800, 2460)</li>
+        <li>(8500, 3300)</li>
+        <li>(12000, 3700)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <options>
+          <GI_LegionRecruit>8</GI_LegionRecruit>
+          <GI_Legionary>8</GI_Legionary>
+          <GI_LegionSkirmisher>5</GI_LegionSkirmisher>
+          <GI_LegionVeteran>2</GI_LegionVeteran>
+          <GI_LegionShockThrower>1</GI_LegionShockThrower>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>55</commonality>
+        <options>
+          <GI_Legionary>6</GI_Legionary>
+          <GI_LegionSkirmisher>4</GI_LegionSkirmisher>
+          <GI_LegionVeteran>7</GI_LegionVeteran>
+          <GI_LegionShockThrower>5</GI_LegionShockThrower>
+          <GI_LegionMarshal>1</GI_LegionMarshal>
+          <GI_LegionJotunEliteF>1.2</GI_LegionJotunEliteF>
+          <GI_LegionJotunEliteM>1.2</GI_LegionJotunEliteM>
+          <GI_LegionCyclops>0.6</GI_LegionCyclops>
+          <GI_LegionBreaker>0.1</GI_LegionBreaker>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>24</commonality>
+        <options>
+          <GI_LegionVeteran>3</GI_LegionVeteran>
+          <GI_LegionShockThrower>4</GI_LegionShockThrower>
+          <GI_LegionMarshal>2</GI_LegionMarshal>
+          <GI_LegionJotunEliteF>3</GI_LegionJotunEliteF>
+          <GI_LegionJotunEliteM>3</GI_LegionJotunEliteM>
+          <GI_LegionCyclops>2</GI_LegionCyclops>
+          <GI_LegionBreaker>0.3</GI_LegionBreaker>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <GI_LegionRecruit>9</GI_LegionRecruit>
+          <GI_Legionary>3</GI_Legionary>
+          <GI_LegionTrader>5</GI_LegionTrader>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <GI_LegionRecruit>5</GI_LegionRecruit>
+          <GI_Legionary>8</GI_Legionary>
+          <GI_LegionSkirmisher>6</GI_LegionSkirmisher>
+          <GI_LegionVeteran>3</GI_LegionVeteran>
+          <GI_LegionShockThrower>3</GI_LegionShockThrower>
+          <GI_LegionMarshal>1</GI_LegionMarshal>
+          <GI_LegionJotunEliteF>0.7</GI_LegionJotunEliteF>
+          <GI_LegionJotunEliteM>0.7</GI_LegionJotunEliteM>
+          <GI_LegionCyclops>0.25</GI_LegionCyclops>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement_RangedOnly</kindDef>
+        <options>
+          <GI_LegionSkirmisher>3</GI_LegionSkirmisher>
+          <GI_LegionShockThrower>1</GI_LegionShockThrower>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <GI_LegionTrader>1</GI_LegionTrader>
+        </traders>
+        <carriers>
+          <Muffalo>4</Muffalo>
+          <HC_WoollyMammoth>1</HC_WoollyMammoth>
+        </carriers>
+        <guards>
+          <GI_Legionary>5</GI_Legionary>
+          <GI_LegionSkirmisher>3</GI_LegionSkirmisher>
+          <GI_LegionRecruit>2</GI_LegionRecruit>
+        </guards>
+      </li>
+    </pawnGroupMakers>
+  </FactionDef>
+</Defs>

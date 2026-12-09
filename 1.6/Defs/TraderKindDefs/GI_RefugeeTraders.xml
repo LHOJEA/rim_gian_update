@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TraderKindDef>
+    <defName>GI_RefugeeGoods</defName>
+    <label>giant provisions trader</label>
+    <description>A tribal caravan carrying ordinary supplies, giant provisions and hand-made equipment.</description>
+    <category>BulkGoods</category>
+    <requestable>true</requestable>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>950~1650</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodLog</thingDef>
+        <countRange>250~550</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Cloth</thingDef>
+        <countRange>180~450</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BlocksGranite</thingDef>
+        <countRange>0~180</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>BlocksLimestone</thingDef>
+        <countRange>0~180</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Pemmican</thingDef>
+        <countRange>280~520</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineHerbal</thingDef>
+        <countRange>12~35</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Campagne</thingDef>
+        <countRange>18~55</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodenJerky</thingDef>
+        <countRange>70~230</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>StoneSoup</thingDef>
+        <countRange>12~50</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GiantFoodLump</thingDef>
+        <countRange>100~280</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MammothCheese</thingDef>
+        <countRange>10~30</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_GiantClub</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_IvoryClub</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Clothes</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Bonepauldron</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Insignia</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Textiles</categoryDef>
+        <thingDefCountRange>2~4</thingDefCountRange>
+        <totalPriceRange>380~900</totalPriceRange>
+        <maxTechLevelGenerate>Neolithic</maxTechLevelGenerate>
+        <excludedThingDefs>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">Leather_Dread</li>
+        </excludedThingDefs>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>FoodRaw</categoryDef>
+        <thingDefCountRange>4~6</thingDefCountRange>
+        <totalPriceRange>700~1500</totalPriceRange>
+        <maxTechLevelGenerate>Neolithic</maxTechLevelGenerate>
+        <excludedCategories>
+          <li>EggsFertilized</li>
+        </excludedCategories>
+      </li>
+      <li Class="StockGenerator_Animals">
+        <maxWildness>0.7</maxWildness>
+        <kindCountRange>1~2</kindCountRange>
+        <countRange>2~4</countRange>
+        <tradeTagsSell>
+          <li>AnimalFarm</li>
+        </tradeTagsSell>
+        <tradeTagsBuy>
+          <li>AnimalExotic</li>
+        </tradeTagsBuy>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Art</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>MusicalInstrument</tag>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>GI_RefugeeSlaver</defName>
+    <label>giant refugee slaver</label>
+    <description>A refugee caravan that trades human and giant captives.</description>
+    <category>Slaver</category>
+    <requestable>false</requestable>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>850~1500</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Pemmican</thingDef>
+        <countRange>120~240</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineHerbal</thingDef>
+        <countRange>10~22</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodenJerky</thingDef>
+        <countRange>45~100</countRange>
+      </li>
+      <li Class="StockGenerator_Slaves">
+        <countRange>1~3</countRange>
+      </li>
+      <li Class="StockGenerator_Slaves">
+        <countRange>1~2</countRange>
+        <respectPopulationIntent>false</respectPopulationIntent>
+        <slaveKindDef>GI_RefugeeGiantSlave</slaveKindDef>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Art</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>MusicalInstrument</tag>
+      </li>
+    </stockGenerators>
+    <commonalityMultFromPopulationIntent>
+      <points>
+        <li>(0.2, 0)</li>
+        <li>(1, 1)</li>
+        <li>(2, 3)</li>
+      </points>
+    </commonalityMultFromPopulationIntent>
+  </TraderKindDef>
+</Defs>

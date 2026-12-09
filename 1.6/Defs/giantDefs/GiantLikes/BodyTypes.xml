@@ -4,12 +4,12 @@
   <BodyTypeDef>
     <defName>GiantF</defName>
     <label>Giant Female</label>
-    <bodyNakedGraphicPath>Giant/Bodies/Naked_GiantF</bodyNakedGraphicPath>
+    <bodyNakedGraphicPath>Giant/Giantlike/Bodies/Naked_GiantF</bodyNakedGraphicPath>
   </BodyTypeDef>
 
   <BodyTypeDef>
     <defName>GiantM</defName>
     <label>Giant Male</label>
-    <bodyNakedGraphicPath>Giant/Bodies/Naked_GiantM</bodyNakedGraphicPath>
+    <bodyNakedGraphicPath>Giant/Giantlike/Bodies/Naked_GiantM</bodyNakedGraphicPath>
   </BodyTypeDef>
 </Defs>

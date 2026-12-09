@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GeneDef>
+    <defName>GI_AntiGourmand</defName>
+    <label>Gourmand Suppression</label>
+    <labelShortAdj>Gourmand Suppression</labelShortAdj>
+    <description>A person with this gene no longer experiences pathological gluttony.</description>
+    <iconPath>Icon/GIGourGene/GI_GeneNoGour</iconPath>
+    <displayCategory>Violence</displayCategory>
+    <displayOrderInCategory>-1</displayOrderInCategory>
+    <exclusionTags>
+      <li>Gourmand</li>
+    </exclusionTags>
+    <suppressedTraits>
+      <li>
+        <def>Gourmand</def>
+      </li>
+    </suppressedTraits>
+    <biostatCpx>1</biostatCpx>
+    <biostatMet>-3</biostatMet>
+    <selectionWeight>1</selectionWeight>
+    <canGenerateInGeneSet>true</canGenerateInGeneSet>
+  </GeneDef>
+  <XenotypeDef ParentName="GI_GiantXenotypeTemplate">
+    <defName>GianthcXenotype_AntiGourmand</defName>
+    <label>giant (gourmand suppression)</label>
+    <description>A rare giant lineage whose inherited genes suppress pathological gluttony. It otherwise shares the usual giant gene set.</description>
+    <factionlessGenerationWeight>0</factionlessGenerationWeight>
+    <genes>
+      <li>GI_AntiGourmand</li>
+    </genes>
+  </XenotypeDef>
+</Defs>

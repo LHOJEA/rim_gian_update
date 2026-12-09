@@ -59,6 +59,7 @@
     <weaponTags>
       <li>Giant_Ranged</li>
 	  <li>GiantWild</li>
+      <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -140,6 +141,7 @@
     <weaponTags>
 	  <li>Giant_Ranged</li>
 	  <li>GiantWild</li>
+	  <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -222,6 +224,7 @@
     <weaponTags>
       <li>Giant_Ranged</li>
 	  <li>GiantWild</li>
+      <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -304,9 +307,8 @@
     </statBases>
     <weaponTags>
 	  <li>Giant_Ranged</li>
-	  <li>GiantWarrior</li>
 	  <li>GiantHunter</li>
-	  <li>GiantChampion</li>
+	  <li>GI_LegionJavelin</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -388,7 +390,6 @@
     </statBases>
     <weaponTags>
 	  <li>Giant_Ranged</li>
-	  <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -405,7 +406,7 @@
         <warmupTime>2.25</warmupTime>
         <range>26.8</range>
 		<burstShotCount>6</burstShotCount>
-		<ticksBetweenBurstShots>0.1</ticksBetweenBurstShots>
+		<ticksBetweenBurstShots>0</ticksBetweenBurstShots>
         <soundCast>Interact_BeatFire</soundCast>
         <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
       </li>
@@ -466,7 +467,6 @@
     </statBases>
     <weaponTags>
 	  <li>Giant_Ranged</li>
-	  <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -551,7 +551,6 @@
     </statBases>
     <weaponTags>
 	  <li>Giant_Ranged</li>
-	  <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>
@@ -634,7 +633,6 @@
     </statBases>
     <weaponTags>
       <li>Giant_Ranged</li>
-	    <li>GiantHunter</li>
     </weaponTags>
     <recipeMaker>
       <researchPrerequisite>Smithing</researchPrerequisite>
@@ -726,6 +724,7 @@
 	<equippedAngleOffset>-45</equippedAngleOffset>
     <weaponTags>
 	    <li>Giant_Ranged</li>
+	    <li>GI_LegionShockWeapon</li>
     </weaponTags>
     <recipeMaker>
         <recipeUsers>

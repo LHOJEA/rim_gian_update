@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_RefugeeGoods.label>거인 물자 상인</GI_RefugeeGoods.label>
+  <GI_RefugeeGoods.description>일반 물자와 거인 식량, 손수 만든 장비를 함께 싣고 다니는 부족 대상입니다.</GI_RefugeeGoods.description>
+  <GI_RefugeeSlaver.label>피난 거인 노예 상인</GI_RefugeeSlaver.label>
+  <GI_RefugeeSlaver.description>인간과 거인 포로를 거래하는 피난 부족의 대상입니다.</GI_RefugeeSlaver.description>
+</LanguageData>

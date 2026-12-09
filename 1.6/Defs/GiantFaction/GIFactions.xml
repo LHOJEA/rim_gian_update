@@ -66,21 +66,33 @@
     <categoryTag>Tribal</categoryTag>
     <listOrderPriority>20</listOrderPriority>
     <settlementGenerationWeight>1</settlementGenerationWeight>
+    <basicMemberKind>Gi_Warrior</basicMemberKind>
+    <fixedLeaderKinds Inherit="False">
+      <li>Gi_Champion</li>
+    </fixedLeaderKinds>
+    <apparelStuffFilter Inherit="False">
+      <thingDefs>
+        <li>Cloth</li>
+        <li>Leather_Plain</li>
+        <li>Leather_Light</li>
+        <li>Leather_Heavy</li>
+      </thingDefs>
+    </apparelStuffFilter>
     <requiredCountAtGameStart>1</requiredCountAtGameStart>
     <maxConfigurableAtWorldCreation>2</maxConfigurableAtWorldCreation>
     <canMakeRandomly>true</canMakeRandomly>
-    <canSiege>true</canSiege>
+    <canSiege>false</canSiege>
 	  <canStageAttacks>true</canStageAttacks>
     <factionIconPath>Icon/SG_Icon</factionIconPath>
     <factionNameMaker>NamerFactionTribal</factionNameMaker>
     <settlementNameMaker>NamerSettlementTribal</settlementNameMaker>
     <techLevel>Neolithic</techLevel>
-    <disallowedRaidStrategies>
+    <disallowedRaidStrategies Inherit="False">
       <li>Siege</li>
       <li>ImmediateAttackSmart</li>
       <li>ImmediateAttackBreachingSmart</li>
     </disallowedRaidStrategies>
-	  <backstoryFilters>
+	  <backstoryFilters Inherit="False">
       <li>
         <categories>
           <li>Tribal</li>
@@ -88,92 +100,93 @@
       </li>
     </backstoryFilters>
     <leaderTitle>chief</leaderTitle>
-    <xenotypeSet>
-      <xenotypeChances>
-        <GianthcXenotype MayRequire="Ludeon.RimWorld.Biotech">90</GianthcXenotype>
-        <Baseliner MayRequire="Ludeon.RimWorld.Biotech">10</Baseliner>
-      </xenotypeChances>
-    </xenotypeSet>
-    <caravanTraderKinds>
+    <caravanTraderKinds Inherit="False">
       <li>Caravan_Neolithic_BulkGoods</li>
       <li>Caravan_Neolithic_WarMerchant</li>
       <li>Caravan_Neolithic_Slaver</li>
       <li>Caravan_Neolithic_ShamanMerchant</li>
     </caravanTraderKinds>
-    <visitorTraderKinds>
+    <visitorTraderKinds Inherit="False">
       <li>Visitor_Neolithic_Standard</li>
     </visitorTraderKinds>
-    <baseTraderKinds>
+    <baseTraderKinds Inherit="False">
       <li>Base_Neolithic_Standard</li>
     </baseTraderKinds>
 	<allowedArrivalTemperatureRange>-70~40</allowedArrivalTemperatureRange>
-	 <raidCommonalityFromPointsCurve>
+	 <raidCommonalityFromPointsCurve Inherit="False">
       <points>
         <li>(0, 1)</li> <!--Constant 1 at all points levels-->
       </points>
     </raidCommonalityFromPointsCurve>
     <raidLootMaker>TribeRaidLootMaker</raidLootMaker>
-    <maxPawnCostPerTotalPointsCurve>
+    <maxPawnCostPerTotalPointsCurve Inherit="False">
       <points>
-        <li>(0,35)</li>
-        <li>(70, 50)</li>
-        <li>(800, 100)</li>
-        <li>(1300, 150)</li>
-        <li>(100000, 10000)</li>
+        <li>(0, 45)</li>
+        <li>(100, 50)</li>
+        <li>(180, 90)</li>
+        <li>(200, 200)</li>
+        <li>(250, 255)</li>
+        <li>(450, 280)</li>
+        <li>(850, 350)</li>
+        <li>(1400, 425)</li>
+        <li>(2150, 515)</li>
+        <li>(5000, 600)</li>
       </points>
     </maxPawnCostPerTotalPointsCurve>
-    <pawnGroupMakers>
-      <li>
-        <!-- 노예+거인 전면전 -->
-        <kindDef>Combat</kindDef>
-        <commonality>100</commonality>
-        <options>
-          <Gi_Slave>8</Gi_Slave>
-          <Gi_Warrior>5</Gi_Warrior>
-          <Gi_Thrower>5</Gi_Thrower>
-          <Gi_ExpertWarrior>3</Gi_ExpertWarrior>
-          <Gi_ExpertThrower>3</Gi_ExpertThrower>
-          <Gi_Champion>1</Gi_Champion>
-        </options>
-      </li>
-	  <li>
-        <!-- 거인 전면전 -->
-        <kindDef>Combat</kindDef>
-        <commonality>100</commonality>
-        <options>
-		  <Gi_Slave>8</Gi_Slave>
-		  <Gi_Warrior>5</Gi_Warrior>
-		  <Gi_Thrower>5</Gi_Thrower>
-		  <Gi_ExpertWarrior>3</Gi_ExpertWarrior>
-		  <Gi_ExpertThrower>3</Gi_ExpertThrower>
-		  <Gi_Champion>1</Gi_Champion>
-        </options>
-      </li>
+    <pawnGroupMakers Inherit="False">
       <li>
         <!-- 노예부대 -->
         <kindDef>Combat</kindDef>
-        <commonality>60</commonality>
-		<maxTotalPoints>2000</maxTotalPoints>
+        <commonality>400</commonality>
+        <maxTotalPoints>225</maxTotalPoints>
         <options>
-		  <Gi_Slave>5</Gi_Slave>
-		  <HC_WoollyMammoth>3</HC_WoollyMammoth>
-		  <Gi_ExpertWarrior>2</Gi_ExpertWarrior>
+          <Gi_HumanSlaveRaider>1</Gi_HumanSlaveRaider>
+        </options>
+      </li>
+      <li>
+        <!-- 거인 전면전 -->
+        <kindDef>Combat</kindDef>
+        <commonality>180</commonality>
+        <maxTotalPoints>520</maxTotalPoints>
+        <options>
+          <Gi_Slave>8</Gi_Slave>
+          <Gi_Warrior>2</Gi_Warrior>
+        </options>
+      </li>
+      <li>
+        <!-- 노예+거인 전면전 -->
+        <kindDef>Combat</kindDef>
+        <commonality>20</commonality>
+        <maxTotalPoints>1000</maxTotalPoints>
+        <options>
+          <Gi_HumanSlaveRaider>0.6</Gi_HumanSlaveRaider>
+          <Gi_Slave>5</Gi_Slave>
+          <Gi_Warrior>7</Gi_Warrior>
+          <Gi_Thrower>7</Gi_Thrower>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>100</commonality>
+        <maxTotalPoints>2200</maxTotalPoints>
+        <options>
+          <Gi_Warrior>7</Gi_Warrior>
+          <Gi_Thrower>6</Gi_Thrower>
+          <Gi_ExpertWarrior>5</Gi_ExpertWarrior>
+          <Gi_ExpertThrower>4</Gi_ExpertThrower>
         </options>
       </li>
       <li>
         <!-- 거인정예 -->
         <kindDef>Combat</kindDef>
-        <commonality>60</commonality>
-		<maxTotalPoints>4000</maxTotalPoints>
+        <commonality>120</commonality>
         <options>
-          <Gi_Warrior>6</Gi_Warrior>
-		  <Gi_Thrower>4</Gi_Thrower>
-		  <Gi_ExpertWarrior>3</Gi_ExpertWarrior>
-		  <Gi_ExpertThrower>3</Gi_ExpertThrower>
-		  <Gi_Champion>2</Gi_Champion>
-      </options>
+          <Gi_ExpertWarrior>6</Gi_ExpertWarrior>
+          <Gi_ExpertThrower>6</Gi_ExpertThrower>
+          <Gi_Champion>4</Gi_Champion>
+        </options>
       </li>
-      <li>
+          <li>
         <!-- Peaceful -->
         <kindDef>Peaceful</kindDef>
         <options>
@@ -196,6 +209,27 @@
           <Gi_ExpertThrower>4</Gi_ExpertThrower>
           <Gi_Champion>3</Gi_Champion>
         </options>
+      </li>
+      <li>
+        <kindDef>Settlement_RangedOnly</kindDef>
+        <options>
+          <Gi_Thrower>6</Gi_Thrower>
+          <Gi_ExpertThrower>4</Gi_ExpertThrower>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <traders>
+          <Gi_Warrior>1</Gi_Warrior>
+        </traders>
+        <carriers>
+          <HC_WoollyMammoth>1</HC_WoollyMammoth>
+          <Muffalo>2</Muffalo>
+        </carriers>
+        <guards>
+          <Gi_Warrior>6</Gi_Warrior>
+          <Gi_Thrower>4</Gi_Thrower>
+        </guards>
       </li>
     </pawnGroupMakers>
     <settlementTexturePath>Icon/SG_Icon</settlementTexturePath>

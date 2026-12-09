@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TraderKindDef>
+    <defName>GI_LegionSupplies</defName>
+    <label>legion supply merchant</label>
+    <description>A quartermaster caravan selling metals, provisions, textiles and basic equipment.</description>
+    <category>BulkGoods</category>
+    <requestable>true</requestable>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>1600~3000</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Steel</thingDef>
+        <countRange>400~850</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodLog</thingDef>
+        <countRange>100~300</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Cloth</thingDef>
+        <countRange>160~420</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentIndustrial</thingDef>
+        <countRange>18~45</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>10~28</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Pemmican</thingDef>
+        <countRange>100~250</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Campagne</thingDef>
+        <countRange>25~65</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GiantFoodLump</thingDef>
+        <countRange>80~250</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodenJerky</thingDef>
+        <countRange>80~180</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Clothes</thingDef>
+        <countRange>1~3</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Shadehat</thingDef>
+        <countRange>0~2</countRange>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>FoodRaw</categoryDef>
+        <thingDefCountRange>4~6</thingDefCountRange>
+        <totalPriceRange>850~1750</totalPriceRange>
+        <excludedCategories>
+          <li>EggsFertilized</li>
+        </excludedCategories>
+      </li>
+      <li Class="StockGenerator_Category">
+        <categoryDef>Textiles</categoryDef>
+        <thingDefCountRange>2~3</thingDefCountRange>
+        <totalPriceRange>500~1000</totalPriceRange>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Art</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>MusicalInstrument</tag>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>GI_LegionArms</defName>
+    <label>legion arms merchant</label>
+    <description>An armorer caravan selling giant weapons and armor in limited lots.</description>
+    <category>CombatSupplier</category>
+    <requestable>true</requestable>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>1300~2700</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>8~18</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_MetalLongSword</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Cleaver</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Hammer</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Ram</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Javelin</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Brigandine</thingDef>
+        <countRange>1~2</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Pauldron</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Potlid</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Mechashell</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Weapon</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Armor</tag>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>GI_LegionRare</defName>
+    <label>legion rare goods merchant</label>
+    <description>A specialist bringing advanced materials, technical supplies and occasional elite equipment.</description>
+    <category>Exotic</category>
+    <requestable>true</requestable>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>1300~2600</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Plasteel</thingDef>
+        <countRange>95~260</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Uranium</thingDef>
+        <countRange>80~220</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Gold</thingDef>
+        <countRange>15~45</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Hyperweave</thingDef>
+        <countRange>30~100</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>ComponentSpacer</thingDef>
+        <countRange>2~7</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineUltratech</thingDef>
+        <countRange>2~7</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Titansword</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_JotunArmor</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>GI_Powerhelmet</thingDef>
+        <countRange>0~1</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef" MayRequire="Ludeon.RimWorld.Biotech">
+        <thingDef>Genepack</thingDef>
+        <countRange>2~4</countRange>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>ExoticMisc</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>TechHediff</tag>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+  <TraderKindDef>
+    <defName>GI_LegionSlaver</defName>
+    <label>legion slaver</label>
+    <description>A legion caravan that trades human and giant captives.</description>
+    <category>Slaver</category>
+    <requestable>false</requestable>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>1300~2200</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Pemmican</thingDef>
+        <countRange>140~300</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>WoodenJerky</thingDef>
+        <countRange>75~145</countRange>
+      </li>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>MedicineIndustrial</thingDef>
+        <countRange>6~18</countRange>
+      </li>
+      <li Class="StockGenerator_Slaves">
+        <countRange>1~3</countRange>
+      </li>
+      <li Class="StockGenerator_Slaves">
+        <countRange>1~2</countRange>
+        <respectPopulationIntent>false</respectPopulationIntent>
+        <slaveKindDef>GI_LegionGiantSlave</slaveKindDef>
+      </li>
+      <li Class="StockGenerator_BuyExpensiveSimple" />
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>Art</tag>
+      </li>
+      <li Class="StockGenerator_BuyTradeTag">
+        <tag>MusicalInstrument</tag>
+      </li>
+    </stockGenerators>
+    <commonalityMultFromPopulationIntent>
+      <points>
+        <li>(0.2, 0)</li>
+        <li>(1, 1)</li>
+        <li>(2, 3)</li>
+      </points>
+    </commonalityMultFromPopulationIntent>
+  </TraderKindDef>
+</Defs>

@@ -120,7 +120,7 @@
 			<!--=파트제네레이터==========================================================================================-->
 			<alienPartGenerator>
 				<borderScale>3.012</borderScale>
-				<atlasScale>3.012</atlasScale>
+				<atlasScale>3</atlasScale>
 				<headTypes Inherit="False"><!-- 헤드 -->
 					<li>Female_Average1</li>
 					<li>Female_Average2</li>

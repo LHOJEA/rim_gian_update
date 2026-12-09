@@ -53,7 +53,7 @@
 	
 	<GI_Lightningjavelin.label>번개투창</GI_Lightningjavelin.label>
 	<GI_Lightningjavelin.description>매끈하고 단순한 형태의 거대한 재벌린입니다. 재벌린의 끝이 찌르고 들어가면, 내부에서 전기를 발생시킵니다.</GI_Lightningjavelin.description>
-	<GI_Lightningjavelin.Throw.label>번개투창</GI_Lightningjavelin.Throw.label>
+	<GI_Lightningjavelin_Thrown.label>번개투창</GI_Lightningjavelin_Thrown.label>
 	<GI_Lightningjavelin.tools.0.label>장대</GI_Lightningjavelin.tools.0.label>
 	<GI_Lightningjavelin.tools.1.label>창끝</GI_Lightningjavelin.tools.1.label>
 	

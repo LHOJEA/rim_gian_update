@@ -20,6 +20,7 @@
 		</costList>
 		<weaponTags>
 			<li>Giant_Melee</li>
+			<li>GI_LegionDrillWeapon</li>
 		</weaponTags>
 		<statBases>
 			<WorkToMake>106000</WorkToMake>

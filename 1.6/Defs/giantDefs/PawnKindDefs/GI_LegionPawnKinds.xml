@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef Name="GI_LegionPawnBase" ParentName="GI_NpcGiantBase" Abstract="True">
+    <defaultFactionDef>GI_GrandGiantLegion</defaultFactionDef>
+    <minGenerationAge>18</minGenerationAge>
+    <gearHealthRange>0.7~1</gearHealthRange>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>GiantStory</li>
+          <li>GiantWarrior</li>
+          <li>GiantHunter</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionRecruit</defName>
+    <label>giant legion recruit</label>
+    <description>A new recruit armed with a traditional giant weapon.</description>
+    <combatPower>300</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>220~750</apparelMoney>
+    <weaponMoney>300~900</weaponMoney>
+    <apparelTags>
+      <li>GiantWarrior</li>
+      <li>GiantWild</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GiantWarrior</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_Legionary</defName>
+    <label>giant legionary</label>
+    <description>A trained giant soldier with a forged blade and everyday uniform.</description>
+    <combatPower>420</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>850~1200</apparelMoney>
+    <weaponMoney>1400~2000</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionSkirmisher</defName>
+    <label>giant legion skirmisher</label>
+    <description>A giant soldier who supports the legion with traditional javelins.</description>
+    <combatPower>530</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>850~1200</apparelMoney>
+    <weaponMoney>800~1450</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionJavelin</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionVeteran</defName>
+    <label>giant legion veteran</label>
+    <description>An experienced giant in brigandine and metal shoulder armor.</description>
+    <combatPower>750</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>3450~4350</apparelMoney>
+    <weaponMoney>3150~3900</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_Brigandine</li>
+      <li>GI_Pauldron</li>
+      <li>GI_Potlid</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionHeavyWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionMarshal</defName>
+    <label>giant legion marshal</label>
+    <description>A giant officer in brigandine who leads the line with a heavy weapon.</description>
+    <combatPower>950</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>3550~4600</apparelMoney>
+    <weaponMoney>3150~4000</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_Brigandine</li>
+      <li>GI_Pauldron</li>
+      <li>GI_Potlid</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionHeavyWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionTrader</defName>
+    <label>giant legion trader</label>
+    <description>A civilian giant who negotiates supplies and trade for the legion.</description>
+    <combatPower>210</combatPower>
+    <isFighter>false</isFighter>
+    <apparelMoney>220~550</apparelMoney>
+    <trader>true</trader>
+    <apparelTags>
+      <li>GiantWarrior</li>
+    </apparelTags>
+    <weaponMoney>160~440</weaponMoney>
+    <weaponTags>
+      <li>GiantWild</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionGiantSlave</defName>
+    <label>giant captive for sale</label>
+    <description>A captive giant brought to trade by a legion slaver.</description>
+    <combatPower>180</combatPower>
+    <isFighter>false</isFighter>
+    <apparelMoney>90~230</apparelMoney>
+    <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+    <apparelTags>
+      <li>GiantWild</li>
+    </apparelTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionShockThrower</defName>
+    <label>giant legion shock thrower</label>
+    <description>A specialist who uses an electrified javelin and wears a reinforced shell.</description>
+    <combatPower>870</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>4600~5500</apparelMoney>
+    <weaponMoney>2550~3300</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_Mechashell</li>
+      <li>GI_Potlid</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionShockWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionJotunEliteF</defName>
+    <label>giant Jotun elite</label>
+    <description>An elite giant in Jotun armor with a combined hammer and shield.</description>
+    <combatPower>1450</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>7100~8450</apparelMoney>
+    <weaponMoney>4350~5100</weaponMoney>
+    <fixedGender>Female</fixedGender>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_JotunArmor</li>
+      <li>GI_JotunPauldron</li>
+      <li>GI_JotunHelmetF</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionJotunWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionJotunEliteM</defName>
+    <label>giant Jotun elite</label>
+    <description>An elite giant in Jotun armor with a combined hammer and shield.</description>
+    <combatPower>1450</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>7100~8450</apparelMoney>
+    <weaponMoney>4350~5100</weaponMoney>
+    <fixedGender>Male</fixedGender>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_JotunArmor</li>
+      <li>GI_JotunPauldron</li>
+      <li>GI_JotunHelmetM</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionJotunWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionCyclops</defName>
+    <label>giant Cyclops heavy</label>
+    <description>A heavily armored giant carrying a titan sword in Cyclops armor.</description>
+    <combatPower>2450</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>13200~15700</apparelMoney>
+    <weaponMoney>3300~4300</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_Powerarmour</li>
+      <li>GI_Powerhelmet</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionTitanWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+  <PawnKindDef ParentName="GI_LegionPawnBase">
+    <defName>GI_LegionBreaker</defName>
+    <label>giant legion breaker</label>
+    <description>An exceptional Cyclops specialist sent into battle with a giant drill.</description>
+    <combatPower>3300</combatPower>
+    <isFighter>true</isFighter>
+    <apparelMoney>13200~15700</apparelMoney>
+    <weaponMoney>4500~5400</weaponMoney>
+    <apparelRequired>
+      <li>GI_Clothes</li>
+      <li>GI_Powerarmour</li>
+      <li>GI_Powerhelmet</li>
+    </apparelRequired>
+    <apparelTags>
+      <li>GI_LegionUniform</li>
+    </apparelTags>
+    <weaponTags>
+      <li>GI_LegionDrillWeapon</li>
+    </weaponTags>
+  </PawnKindDef>
+</Defs>

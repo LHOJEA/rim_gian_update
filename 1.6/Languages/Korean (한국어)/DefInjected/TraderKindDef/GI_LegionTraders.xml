@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_LegionSupplies.label>군단 물자상</GI_LegionSupplies.label>
+  <GI_LegionSupplies.description>금속과 식량, 직물, 기본 장비를 교역하는 군단 보급 대상입니다.</GI_LegionSupplies.description>
+  <GI_LegionArms.label>군단 무기상</GI_LegionArms.label>
+  <GI_LegionArms.description>거인 무기와 방어구를 소량씩 교역하는 군단 대상입니다.</GI_LegionArms.description>
+  <GI_LegionRare.label>군단 희귀품 상인</GI_LegionRare.label>
+  <GI_LegionRare.description>고급 소재와 기술 물자, 때때로 정예 장비를 가져오는 전문 대상입니다.</GI_LegionRare.description>
+  <GI_LegionSlaver.label>군단 노예상</GI_LegionSlaver.label>
+  <GI_LegionSlaver.description>인간과 거인 포로를 거래하는 군단 대상입니다.</GI_LegionSlaver.description>
+</LanguageData>

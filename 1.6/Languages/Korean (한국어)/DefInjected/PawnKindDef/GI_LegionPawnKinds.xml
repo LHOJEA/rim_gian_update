@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GI_LegionRecruit.label>거인 군단 신병</GI_LegionRecruit.label>
+  <GI_LegionRecruit.description>전통적인 거인 무기를 지급받은 군단 신병입니다.</GI_LegionRecruit.description>
+  <GI_Legionary.label>거인 군단병</GI_Legionary.label>
+  <GI_Legionary.description>단조한 칼과 평상복을 지급받은 훈련된 거인 병사입니다.</GI_Legionary.description>
+  <GI_LegionSkirmisher.label>거인 군단 투척병</GI_LegionSkirmisher.label>
+  <GI_LegionSkirmisher.description>전통 투창으로 군단을 엄호하는 거인 병사입니다.</GI_LegionSkirmisher.description>
+  <GI_LegionVeteran.label>거인 군단 숙련병</GI_LegionVeteran.label>
+  <GI_LegionVeteran.description>브리건딘과 금속 견갑을 지급받은 숙련된 거인 병사입니다.</GI_LegionVeteran.description>
+  <GI_LegionMarshal.label>거인 군단장</GI_LegionMarshal.label>
+  <GI_LegionMarshal.description>브리건딘과 중무장을 갖추고 전열에서 군단을 지휘하는 거인 장교입니다.</GI_LegionMarshal.description>
+  <GI_LegionTrader.label>거인 군단 상인</GI_LegionTrader.label>
+  <GI_LegionTrader.description>군단을 대표해 보급과 교역을 협상하는 민간인 거인입니다.</GI_LegionTrader.description>
+</LanguageData>
