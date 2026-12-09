@@ -49,7 +49,7 @@
             <xpath>/Defs/ScenarioDef[defName = "GI_Scenario"]/scenario/parts/li[@Class = "ScenPart_ConfigPage_ConfigureStartingPawns"][def = "ConfigPage_ConfigureStartingPawns"]</xpath>
             <value>
                 <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
-                    <def>ConfigurePawnsXenotypes</def>
+                    <def>GI_ConfigurePawnsXenotypes</def>
                     <pawnChoiceCount>8</pawnChoiceCount>
                     <overrideKinds>
                         <li>

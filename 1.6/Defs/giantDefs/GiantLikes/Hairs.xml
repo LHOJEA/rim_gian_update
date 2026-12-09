@@ -89,6 +89,61 @@
     </styleTags>
   </HairDef>
 
+  <HairDef>
+    <defName>GIhair_Male_001</defName>
+    <label>giant topknot</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Hairs/Male/Male_001</texPath>
+    <category>GIhair</category>
+    <styleTags>
+      <li>GIhair</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>GIhair_Male_002</defName>
+    <label>giant side locks</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Hairs/Male/Male_002</texPath>
+    <category>GIhair</category>
+    <styleTags>
+      <li>GIhair</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>GIhair_Female_001</defName>
+    <label>giant rounded bob</label>
+    <styleGender>Female</styleGender>
+    <texPath>Giant/Giantlike/Hairs/Female/Female_001</texPath>
+    <category>GIhair</category>
+    <styleTags>
+      <li>GIhair</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>GIhair_Female_002</defName>
+    <label>giant high bun</label>
+    <styleGender>Female</styleGender>
+    <texPath>Giant/Giantlike/Hairs/Female/Female_002</texPath>
+    <category>GIhair</category>
+    <styleTags>
+      <li>GIhair</li>
+    </styleTags>
+  </HairDef>
+
+  <HairDef>
+    <defName>GIhair_Female_003</defName>
+    <label>giant long waves</label>
+    <styleGender>Female</styleGender>
+    <texPath>Giant/Giantlike/Hairs/Female/Female_003</texPath>
+    <category>GIhair</category>
+    <styleTags>
+      <li>GIhair</li>
+    </styleTags>
+  </HairDef>
+
   <StyleItemCategoryDef>
     <defName>GIhair</defName>
     <label>Giant hair</label>
@@ -136,6 +191,83 @@
       <li>GIbeard</li>
     </styleTags>
   </BeardDef> -->
+
+  <BeardDef>
+    <defName>GIbeard_A</defName>
+    <label>giant full beard</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/GIbeard_A</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
+
+  <BeardDef>
+    <defName>GIbeard_001</defName>
+    <label>giant chinstrap</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/Male_001</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
+
+  <BeardDef>
+    <defName>GIbeard_002</defName>
+    <label>giant boxed beard</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/Male_002</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
+
+  <BeardDef>
+    <defName>GIbeard_003</defName>
+    <label>giant pointed beard</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/Male_003</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
+
+  <BeardDef>
+    <defName>GIbeard_004</defName>
+    <label>giant short chin beard</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/Male_004</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
+
+  <BeardDef>
+    <defName>GIbeard_005</defName>
+    <label>giant forked beard</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/Male_005</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
+
+  <BeardDef>
+    <defName>GIbeard_006</defName>
+    <label>giant long moustache</label>
+    <styleGender>Male</styleGender>
+    <texPath>Giant/Giantlike/Beards/Male_006</texPath>
+    <category>GIbeard</category>
+    <styleTags>
+      <li>GIbeard</li>
+    </styleTags>
+  </BeardDef>
 
   <StyleItemCategoryDef>
     <defName>GIbeard</defName>

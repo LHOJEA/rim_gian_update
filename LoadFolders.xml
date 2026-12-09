@@ -15,6 +15,7 @@
 		<li IfModActive="Ludeon.RimWorld.Anomaly">Giant_Anomaly1.6</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Giant_Odyssey1.6</li>
 		<li IfModActive="Ludeon.RimWorld.Biotech" IfModNotActive="ahsh.NotGourGene">Giant_Genes1.6</li>
+		<li>Giant_Code1.6</li>
 	</v1.6>
 	<v1.7>
 		<li>1.6</li>
@@ -24,5 +25,6 @@
 		<li IfModActive="Ludeon.RimWorld.Anomaly">Giant_Anomaly1.6</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Giant_Odyssey1.6</li>
 		<li IfModActive="Ludeon.RimWorld.Biotech" IfModNotActive="ahsh.NotGourGene">Giant_Genes1.6</li>
+		<li>Giant_Code1.7</li>
 	</v1.7>
 </loadFolders>
